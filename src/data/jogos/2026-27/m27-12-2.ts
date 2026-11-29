@@ -10,6 +10,13 @@ export default defineMatch({
   // Estádio da lista oficial de estádios das equipas (28/09/2026).
   // Equipa de arbitragem do «Lineup Geral» oficial da 12.ª jornada (recebido a 29/11/2026; nomes completos das fichas anteriores).
   officials: { referee: 'Bernardo Kenge Mário', assistants: ['João Manuel Fula António', 'António Domingos Miguel'], fourth: 'Nuno Eduardo Sumbo' },
+  // Resultado e marcadores: captura da Sofascore enviada pelo utilizador (29/11/2026, 20:10): 1-1, intervalo 0-0,
+  // Além 60' (#6, Interclube) e Tchutchu 66' (#22, 1.º de Maio), ambos titulares na ficha.
+  result: { status: 'finished', homeScore: 1, awayScore: 1, halfTimeScore: '0-0', updatedAt: '2026-11-29T20:10:00+01:00' },
+  events: [
+    { minute: 60, type: 'goal', team: 'away', player: 'Além', number: 6, playerId: 'fifa-1jtv3g3', detail: '0-1' },
+    { minute: 66, type: 'goal', team: 'home', player: 'Tchutchu', number: 22, playerId: 'fifa-1nb4bp9', detail: '1-1' },
+  ],
   // Onze inicial, suplentes e treinadores do mesmo «Lineup Geral» (29/11/2026). A ficha não marca capitães.
   // Michel (#12, guarda-redes do 1.º de Maio) ainda sem ficha de jogador.
   coaches: { home: 'Mavi Lopes', away: 'Divaldo Alves' },
