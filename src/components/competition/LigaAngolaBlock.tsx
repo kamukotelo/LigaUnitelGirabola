@@ -235,7 +235,7 @@ export default function LigaAngolaBlock() {
                         && match.awayTeamId === 'petro';
                       const matchDate = new Date(match.date);
                       const timeLabel = isPostponed
-                        ? 'Adiado · Sem data'
+                        ? 'Adiado · Data a confirmar'
                         : `${matchDate.toLocaleTimeString('pt-AO', { hour: '2-digit', minute: '2-digit', timeZone: ANGOLA_TIME_ZONE })}${hasOfficialDate ? '' : ' · Prov.'}`;
                       const homeObj = TEAMS.find((t) => t.id === match.homeTeamId);
                       const awayObj = TEAMS.find((t) => t.id === match.awayTeamId);

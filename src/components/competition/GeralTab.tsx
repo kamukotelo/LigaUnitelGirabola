@@ -59,7 +59,7 @@ function FixtureRow({ match, highlight }: { match: Match; highlight: boolean }) 
       </div>
 
       <span className={`hidden sm:block text-right text-[10px] font-mono uppercase tracking-wider ${isLive ? 'text-red-500 font-black' : isPostponed ? 'text-amber-600 font-black' : 'text-zinc-500'}`}>
-        {isLive ? `● ${match.liveMinute ?? ''}' EM DIRETO` : isPostponed ? 'ADIADO · SEM DATA' : `${new Date(match.date).toLocaleTimeString('pt-AO', { hour: '2-digit', minute: '2-digit', timeZone: ANGOLA_TIME_ZONE })}${hasOfficialDate ? '' : ' · Prov.'}`}
+        {isLive ? `● ${match.liveMinute ?? ''}' EM DIRETO` : isPostponed ? 'ADIADO · DATA A CONFIRMAR' : `${new Date(match.date).toLocaleTimeString('pt-AO', { hour: '2-digit', minute: '2-digit', timeZone: ANGOLA_TIME_ZONE })}${hasOfficialDate ? '' : ' · Prov.'}`}
       </span>
     </Link>
   );

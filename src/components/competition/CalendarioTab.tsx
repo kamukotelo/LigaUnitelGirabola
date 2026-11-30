@@ -134,7 +134,7 @@ function CalendarMatchRow({ match, selectedTeamId }: { match: Match; selectedTea
       className={`group relative z-10 flex flex-col gap-1.5 border-b border-zinc-300/80 px-2.5 py-2.5 transition-all last:border-b-0 ${
         muted ? 'opacity-40 grayscale hover:opacity-80 hover:grayscale-0' : 'hover:bg-orange-50/90'
       }`}
-      title={`${match.homeTeam} — ${match.awayTeam} · ${isPostponed ? 'Adiado, à espera de data' : `${formattedDay} · ${formattedTime}`}`}
+      title={`${match.homeTeam} — ${match.awayTeam} · ${isPostponed ? 'Adiado, data a confirmar' : `${formattedDay} · ${formattedTime}`}`}
     >
       {/* Colunas fixas para emblemas e resultado: garantem que todas as linhas
           partilham exatamente as mesmas guias verticais, independentemente do
@@ -157,7 +157,7 @@ function CalendarMatchRow({ match, selectedTeamId }: { match: Match; selectedTea
       </div>
 
       <div className="flex flex-wrap items-center justify-center gap-1.5 font-mono text-[11px] font-bold uppercase tracking-normal text-zinc-700 sm:text-xs sm:tracking-wide">
-        <span className={isLive ? 'text-red-600' : isPostponed ? 'text-amber-700' : undefined}>{isLive ? `● ${match.liveMinute ?? ''}' · Em direto` : isPostponed ? 'Adiado · À espera de data' : `${formattedDay} · ${formattedTime}`}</span>
+        <span className={isLive ? 'text-red-600' : isPostponed ? 'text-amber-700' : undefined}>{isLive ? `● ${match.liveMinute ?? ''}' · Em direto` : isPostponed ? 'Adiado · Data a confirmar' : `${formattedDay} · ${formattedTime}`}</span>
         {match.stadium && (
           <span className="inline-flex items-center gap-1 text-zinc-600" title={match.stadium}>
             <MapPin size={10} aria-hidden="true" /> <span className="max-w-40 truncate sm:max-w-56">{match.stadium}</span>
