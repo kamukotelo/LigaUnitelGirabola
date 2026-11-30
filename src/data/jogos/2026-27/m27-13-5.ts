@@ -7,5 +7,7 @@ export default defineMatch({
   homeTeamId: 'wiliete',
   awayTeamId: 'petro',
   // Data e hora 02/12, 18:00 → 24/12 (quinta), 17:00 a pedido do Diretor de Competições DCE/ANCAF (Emanuel Valodia, grupo DCE, 18/11/2026); estádio e transmissão sem alteração.
-  schedule: { date: '2026-12-24T17:00:00+01:00', stadium: 'Estádio Nacional de Ombaka', scheduleStatus: 'official', broadcaster: 'Zsports', source: 'Diretor de Competições DCE/ANCAF (Emanuel Valodia, grupo DCE, 18/11/2026); antes: Mapa oficial DCE/ANCAF — 11.ª a 15.ª jornadas (Eng. Valódia), recebido em 29/10/2026' },
+  // 24/12, 17:00 retirado: «data a anunciar», Diretor de Competições DCE/ANCAF (Emanuel Valodia, 30/11/2026). A data abaixo é só
+  // a última marcada e não é mostrada enquanto `postponed` estiver ativo.
+  schedule: { date: '2026-12-24T17:00:00+01:00', postponed: true, stadium: 'Estádio Nacional de Ombaka', scheduleStatus: 'official', broadcaster: 'Zsports', source: 'Data a anunciar: Diretor de Competições DCE/ANCAF (Emanuel Valodia, 30/11/2026); antes: Diretor de Competições DCE/ANCAF (Emanuel Valodia, grupo DCE, 18/11/2026); antes: Mapa oficial DCE/ANCAF — 11.ª a 15.ª jornadas (Eng. Valódia), recebido em 29/10/2026' },
 });
