@@ -24,8 +24,8 @@ assert.equal(match('m27-5-6').broadcaster, 'Zsports');
 assert.equal(match('m27-5-2').broadcaster, 'Zsports');
 // A Rádio 5 é a transmissão por omissão: com broadcaster preenchido, o cartão
 // mostraria "Em direto · Rádio 5" como se fosse televisão.
-assert.equal(match('m27-5-3').broadcaster, undefined);
-assert.equal(d.getMatchBroadcast(match('m27-5-3')), 'Rádio 5');
+// 02/12/2026: o Sagrada–Petro passou a ter transmissão da ZAP (Diretor de Competições, Emanuel Valodia).
+assert.equal(match('m27-5-3').broadcaster, 'ZAP');
 
 // O CR Caála recebe esta época no Estádio Daniel Lutucuta, no Huambo. O
 // calendário do FAF atribui-lhe o Estádio dos Mártires da Canhala em todos os

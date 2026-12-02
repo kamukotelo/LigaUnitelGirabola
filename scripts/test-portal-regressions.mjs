@@ -137,7 +137,8 @@ assert.match(record('m27-5-2'), /date: '2026-09-19T15:30:00\+01:00'[^\n]*broadca
 // Comunicado 010-DCE/ANCAF/2026 remarcou Sagrada–Petro para 4 de novembro; a
 // data final comunicada pela ANCAF a 30/09/2026 é quarta-feira, 9 de dezembro, às 15h.
 assert.match(record('m27-5-3'), /date: '2026-12-09T15:00:00\+01:00'/);
-assert.doesNotMatch(record('m27-5-3'), /broadcaster/);
+// 02/12/2026: o Diretor de Competições (Emanuel Valodia) indicou transmissão da ZAP para o Sagrada–Petro.
+assert.match(record('m27-5-3'), /broadcaster: 'ZAP'/);
 assert.match(record('m27-5-6'), /date: '2026-09-20T17:15:00\+01:00'[^\n]*broadcaster: 'Zsports'/);
 assert.match(publishedCalendar, /"id": "m27-2-1"[\s\S]*?"homeScore": 1[\s\S]*?"awayScore": 2[\s\S]*?"date": "2026-08-27T16:00:00\+01:00"[\s\S]*?"status": "finished"/);
 assert.match(publishedCalendar, /"id": "m27-2-7"[\s\S]*?"homeScore": 1[\s\S]*?"awayScore": 2[\s\S]*?"status": "finished"/);
