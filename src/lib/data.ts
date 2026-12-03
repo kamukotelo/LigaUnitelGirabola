@@ -309,6 +309,12 @@ export interface FifaConnectStatus {
   checks: Record<FifaCheckKey, boolean>;
 }
 
+export interface NewsAnnex {
+  title: string;
+  images: string[];
+  url?: string;
+}
+
 export interface NewsArticle {
   id: string;
   title: string;
@@ -336,6 +342,8 @@ export interface NewsArticle {
   annexTitle?: string;
   annexImages?: string[];
   annexUrl?: string;
+  /** Vários documentos anexos, mostrados por esta ordem (depois do anexo único, se existir). */
+  annexes?: NewsAnnex[];
   /**
    * Nota editorial do portal sobre alterações posteriores (ex.: nova data ou
    * estádio). O texto do comunicado mantém-se fiel ao documento oficial.
@@ -2757,6 +2765,22 @@ export const newsMock: NewsArticle[] = [
     documentImages: ['/comunicados/ancaf-calendario-2-volta-2026-12-02/pagina-1.png'],
     documentUrl: '/comunicados/ancaf-calendario-2-volta-2026-12-02/comunicado.pdf',
     documentPages: 1,
+    updateNote: {
+      date: '3 dez. 2026',
+      text: 'A DCE/ANCAF divulgou o Calendário 2026-27 e o Programa da 2.ª volta (16.ª a 30.ª jornada, de 16/17 de janeiro a 15/16 de maio de 2027, com pausas a 27–28 de março, 17–18 de abril e 1–2 de maio). Ambos estão anexos a este comunicado. O programa fixa o fim de semana de cada jornada; o dia, a hora e o estádio de cada jogo são confirmados nos mapas da jornada.',
+    },
+    annexes: [
+      {
+        title: 'Anexo 1 · Calendário da Liga Unitel Girabola 2026–2027',
+        images: ['/comunicados/ancaf-calendario-2-volta-2026-12-02/anexo-1-calendario-2026-2027.png'],
+        url: '/comunicados/ancaf-calendario-2-volta-2026-12-02/anexo-1-calendario-liga-unitel-girabola-2026-2027.pdf',
+      },
+      {
+        title: 'Anexo 2 · Programa da 2.ª volta da Liga Unitel Girabola 2026–27',
+        images: ['/comunicados/ancaf-calendario-2-volta-2026-12-02/anexo-2-programa-2-volta.png'],
+        url: '/comunicados/ancaf-calendario-2-volta-2026-12-02/anexo-2-programa-2-volta-liga-unitel-girabola-2026-27.pdf',
+      },
+    ],
   },
   {
     id: 'ancaf-1-agosto-kabuscorp-2026-11-26',
