@@ -2743,6 +2743,22 @@ export const TOP_ASSISTS: PlayerStats[] = PLAYERS
 // ── 6. NOTÍCIAS COMPLETA MOCKS ─────────────────────────────────────
 export const newsMock: NewsArticle[] = [
   {
+    id: 'ancaf-calendario-2-volta-2026-12-02',
+    title: '2.ª volta da Liga Unitel Girabola arranca a 16 de janeiro de 2027',
+    category: 'Comunicado Oficial',
+    date: '2 dez. 2026',
+    isoDate: '2026-12-02',
+    summary: 'Depois de uma conferência com os 16 clubes, a ANCAF fixou o arranque da 2.ª volta da Liga Unitel Girabola 2026/2027 para 16 de janeiro de 2027. O calendário detalhado será divulgado mais tarde.',
+    content: 'Num comunicado oficial (N.º 014-DCE/ANCAF/2026), a Direção de Competições da ANCAF informou que, após uma conferência com os representantes dos 16 clubes participantes, foi alcançado um consenso quanto ao calendário competitivo: a 2.ª volta da Liga Unitel Girabola 2026/2027 arranca a 16 de janeiro de 2027.\n\nSegundo a ANCAF, a decisão visa assegurar as melhores condições organizativas, logísticas e desportivas da prova, bem como a integridade física dos atletas. O calendário detalhado dos jogos da segunda volta será divulgado oportunamente nos canais oficiais da instituição.',
+    status: 'published',
+    author: 'Direção de Competições da ANCAF',
+    sourceName: 'ANCAF',
+    sourceUrl: 'https://ancaf.co.ao',
+    documentImages: ['/comunicados/ancaf-calendario-2-volta-2026-12-02/pagina-1.png'],
+    documentUrl: '/comunicados/ancaf-calendario-2-volta-2026-12-02/comunicado.pdf',
+    documentPages: 1,
+  },
+  {
     id: 'ancaf-1-agosto-kabuscorp-2026-11-26',
     title: 'ANCAF repudia atos de violência e abre inquérito sobre incidentes no jogo 1.º de Agosto – Kabuscorp',
     category: 'Comunicado Oficial',
