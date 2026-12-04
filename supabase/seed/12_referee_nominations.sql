@@ -63,6 +63,7 @@ insert into public.ancaf_referee_nominations (season_id, round, match_id, refere
   ('2026-27', 5, 'm27-5-4', 'Aldair Quissanga Rodrigues Carmelino', '["Nery Domingos Pereira Amador da Silva","Josemar Ageu Domingos Francisco"]'::jsonb, 'Laurinda Tchiquele Caluvi'),
   ('2026-27', 5, 'm27-5-6', 'Paulo Sérgio Moreira', '["Lídio Chicomo Cuimbra","Segunda Chisseque Francisco"]'::jsonb, 'Nelson Joaquim Camunga'),
   ('2026-27', 5, 'm27-5-5', 'Gilberto Bernardino Kativa', '["Domingos Jacinto Francisco Ferreira","Lourenço Manuel João"]'::jsonb, 'Maria Tchimbumba Mumboke'),
+  ('2026-27', 5, 'm27-5-3', 'Nelson Agostinho da Silva', '["Domingos Jacinto Francisco Ferreira","Lourenço Manuel João"]'::jsonb, 'Donaciano Mulumba'),
   ('2026-27', 6, 'm27-6-1', 'António Caluassi Dungula', '["Victorino Nangolo Dungula","Zacarias Chivanja Calembe"]'::jsonb, 'Sabino Garcez de Sousa de Carvalho'),
   ('2026-27', 6, 'm27-6-5', 'Bernardo Kenge Mário', '["João Manuel Fula António","António Domingos Miguel"]'::jsonb, 'Alberto Henrique F. Bartolomeu'),
   ('2026-27', 6, 'm27-6-8', 'Nelson Agostinho da Silva', '["Evanildo Gaspar dos Santos Martins","Pedro Domingos de Andrade Micolo"]'::jsonb, 'Aldair Quissanga Rodrigues Carmelino'),
@@ -116,6 +117,13 @@ insert into public.ancaf_referee_nominations (season_id, round, match_id, refere
   ('2026-27', 12, 'm27-12-8', 'Nelson João Milagre', '["Manuel Daniel Coelho","Hélder João Milagre"]'::jsonb, 'Donaciano Mulumba'),
   ('2026-27', 12, 'm27-12-3', 'Sabino de Carvalho', '["Evandro da Rocha","Flávio Dias"]'::jsonb, 'Mária Mumboke'),
   ('2026-27', 12, 'm27-12-2', 'Bernardo Kenge Mário', '["João Manuel Fula António","António Domingos Miguel"]'::jsonb, 'Nuno Eduardo Sumbo'),
+  ('2026-27', 12, 'm27-12-6', 'Bernardo Hossi Nangolo', '["António Emiliano Livongue","Adolfo Luís Mutenha"]'::jsonb, 'João Chipombe'),
   ('2026-27', 13, 'm27-13-3', 'Nelson Agostinho da Silva', '["Domingos Jacinto Francisco Ferreira","António Domingos Miguel"]'::jsonb, 'Carlos Armando da Silva'),
+  ('2026-27', 13, 'm27-13-8', 'Aldair Quissanga Rodrigues Carmelino', '["Nery Domingos Pereira Amador da Silva","Januário Simões Francisco"]'::jsonb, 'Donaciano Mulumba'),
+  ('2026-27', 13, 'm27-13-4', 'Sanda Mateus Miguel Kitu', '["Natarino António Soares","Nelson Lutumba Quiala"]'::jsonb, 'Bernardo Francisco Moreira'),
+  ('2026-27', 13, 'm27-13-7', 'Miguel Tchissingui Augusto Américo', '["Bernardo Kunjuca Lúcio Serafim","Floriano Cawala"]'::jsonb, 'Gilberto Bernardino Kativa'),
+  ('2026-27', 13, 'm27-13-1', 'Chitano Domingos Francisco', '["Wilson Valdmiro Ntyamba","Andália Bimbi Francisco Jeremias"]'::jsonb, 'Rafael Miguel Dala'),
+  ('2026-27', 13, 'm27-13-2', 'Paulo Sérgio Moreira', '["Segunda Chisseque Francisco","Lídio Chicomo Cuimbra"]'::jsonb, 'Bernardo Kenge Mário'),
+  ('2026-27', 13, 'm27-13-6', 'Chitano Domingos Francisco', '["Wilson Valdmiro Ntyamba","João Manuel Fula António"]'::jsonb, 'Alzandre Diógenes Muiamba Capola'),
   ('2026-27', 14, 'm27-14-6', 'Bernardo Kenge Mário', '["Pedro Domingos de Andrade Micolo","João Manuel Fula António"]'::jsonb, 'Sanda Mateus Miguel Kitu')
 on conflict (match_id) do update set season_id = excluded.season_id, round = excluded.round, referee = excluded.referee, assistants = excluded.assistants, fourth_official = excluded.fourth_official;
