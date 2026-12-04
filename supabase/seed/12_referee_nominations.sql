@@ -116,5 +116,6 @@ insert into public.ancaf_referee_nominations (season_id, round, match_id, refere
   ('2026-27', 12, 'm27-12-8', 'Nelson João Milagre', '["Manuel Daniel Coelho","Hélder João Milagre"]'::jsonb, 'Donaciano Mulumba'),
   ('2026-27', 12, 'm27-12-3', 'Sabino de Carvalho', '["Evandro da Rocha","Flávio Dias"]'::jsonb, 'Mária Mumboke'),
   ('2026-27', 12, 'm27-12-2', 'Bernardo Kenge Mário', '["João Manuel Fula António","António Domingos Miguel"]'::jsonb, 'Nuno Eduardo Sumbo'),
+  ('2026-27', 13, 'm27-13-3', 'Nelson Agostinho da Silva', '["Domingos Jacinto Francisco Ferreira","António Domingos Miguel"]'::jsonb, 'Carlos Armando da Silva'),
   ('2026-27', 14, 'm27-14-6', 'Bernardo Kenge Mário', '["Pedro Domingos de Andrade Micolo","João Manuel Fula António"]'::jsonb, 'Sanda Mateus Miguel Kitu')
 on conflict (match_id) do update set season_id = excluded.season_id, round = excluded.round, referee = excluded.referee, assistants = excluded.assistants, fourth_official = excluded.fourth_official;

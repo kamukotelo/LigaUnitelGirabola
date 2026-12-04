@@ -6,6 +6,8 @@ export default defineMatch({
   round: 30,
   homeTeamId: 'libolo',
   awayTeamId: 'lundasul',
-  schedule: { date: '2027-05-15T14:00:00+00:00', stadium: 'Estádio Mário Pacheco', scheduleStatus: 'provisional' },
-  // Estádio da lista oficial de estádios das equipas (28/09/2026).
+  // Estádio Mário Pacheco → Estádio do Sagrada Esperança (inversão do campo, contrapartida do m27-15-4) e quadro
+  // «Inversão do campo», a pedido do Diretor de Competições DCE/ANCAF (Emanuel Valodia, 04/12/2026); data e hora
+  // continuam provisórias (Programa da 2.ª volta fixa só o fim de semana).
+  schedule: { date: '2027-05-15T14:00:00+00:00', stadium: 'Estádio do Sagrada Esperança', scheduleStatus: 'provisional', source: 'Estádio do Sagrada Esperança (inversão do campo): Diretor de Competições DCE/ANCAF (Emanuel Valodia, 04/12/2026); fim de semana: Programa da 2.ª volta DCE/ANCAF 2026-27', stadiumException: 'Jogo do Libolo no Estádio do Sagrada Esperança (casa do Lunda Sul) em vez do Estádio Mário Pacheco, por inversão do campo (o m27-15-4 passou para o Mário Pacheco), a pedido do Diretor de Competições DCE/ANCAF (Emanuel Valodia, 04/12/2026)', fieldInversionNote: true },
 });
