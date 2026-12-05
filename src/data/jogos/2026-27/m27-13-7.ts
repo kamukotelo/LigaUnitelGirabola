@@ -11,4 +11,9 @@ export default defineMatch({
   // Equipa de arbitragem: FCMS «Oficiais da partida» (n.º 100), enviada pelo Diretor de Competições DCE/ANCAF
   // (Emanuel Valodia, 04/12/2026).
   officials: { referee: 'Miguel Tchissingui Augusto Américo', assistants: ['Bernardo Kunjuca Lúcio Serafim', 'Floriano Cawala'], fourth: 'Gilberto Bernardino Kativa' },
+  // Resultado e marcador: captura da Sofascore enviada pelo utilizador (05/12/2026, 20:47): 1-0, intervalo 0-0.
+  result: { status: 'finished', homeScore: 1, awayScore: 0, halfTimeScore: '0-0', updatedAt: '2026-12-05T20:47:00+01:00' },
+  events: [
+    { minute: 63, type: 'goal', team: 'home', player: 'Ado Pena', number: 27, playerId: 'ado-pena-huila', detail: '1-0' },
+  ],
 });

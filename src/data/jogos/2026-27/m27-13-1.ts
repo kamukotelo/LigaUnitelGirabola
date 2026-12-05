@@ -58,4 +58,11 @@ export default defineMatch({
       { name: 'Yano', number: 38, isStarter: false, playerId: 'adriano-nicolau-caala' },
     ],
   },
+  // Resultado e marcador: captura da Sofascore enviada pelo utilizador (05/12/2026, 20:47): 0-1, intervalo 0-1.
+  // A captura atribui o golo (19') a «Alberto Calepi», nome que não consta da ficha do Caála (é o nome civil do Deco,
+  // do 1.º de Maio): fica por identificar até ao relatório do árbitro.
+  result: { status: 'finished', homeScore: 0, awayScore: 1, halfTimeScore: '0-1', updatedAt: '2026-12-05T20:47:00+01:00' },
+  events: [
+    { minute: 19, type: 'goal', team: 'away', player: 'Por identificar', detail: '0-1 · «Alberto Calepi» na captura' },
+  ],
 });

@@ -59,4 +59,13 @@ export default defineMatch({
       { name: 'Cláudio', number: 30, isStarter: false, playerId: 'claudio-primeiromaio' },
     ],
   },
+  // Resultado e marcadores: captura da Sofascore enviada pelo utilizador (05/12/2026, 20:46): 1-3, intervalo 0-0.
+  // «Lando» = M. Lando (#5); «Cláudio» (#30, suplente na ficha).
+  result: { status: 'finished', homeScore: 1, awayScore: 3, halfTimeScore: '0-0', updatedAt: '2026-12-05T20:46:00+01:00' },
+  events: [
+    { minute: 46, type: 'goal', team: 'away', player: 'Deco', number: 9, playerId: 'fifa-1jsrcp9', detail: '0-1' },
+    { minute: 54, type: 'goal', team: 'away', player: 'Jesus Cristo', number: 27, playerId: 'jesus-cristo-primeiromaio', detail: '0-2' },
+    { minute: 73, type: 'goal', team: 'home', player: 'M. Lando', number: 5, playerId: 'marcos-cabinda', detail: '1-2' },
+    { minute: 84, type: 'goal', team: 'away', player: 'Cláudio', number: 30, playerId: 'claudio-primeiromaio', detail: '1-3' },
+  ],
 });

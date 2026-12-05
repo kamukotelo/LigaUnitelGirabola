@@ -58,4 +58,13 @@ export default defineMatch({
       { name: 'Valério', number: 29, position: 'MID', isStarter: false, playerId: 'valerio-lobito' },
     ],
   },
+  // Resultado e marcadores: captura da Sofascore enviada pelo utilizador (05/12/2026, 20:47): 3-1, intervalo 0-1.
+  // «Elieve Duarte» = Elieve (#9); «Mona Maleco» = Mona (#17, suplente na ficha).
+  result: { status: 'finished', homeScore: 3, awayScore: 1, halfTimeScore: '0-1', updatedAt: '2026-12-05T20:47:00+01:00' },
+  events: [
+    { minute: 10, type: 'goal', team: 'away', player: 'Elieve', number: 9, playerId: 'elieve-lobito', detail: '0-1' },
+    { minute: 54, type: 'goal', team: 'home', player: 'Benarfa', number: 18, playerId: 'fifa-1jrku39', detail: '1-1' },
+    { minute: 62, type: 'goal', team: 'home', player: 'Benarfa', number: 18, playerId: 'fifa-1jrku39', detail: '2-1' },
+    { minute: 77, type: 'goal', team: 'home', player: 'Mona', number: 17, playerId: 'fifa-1jxicb5', detail: '3-1' },
+  ],
 });
