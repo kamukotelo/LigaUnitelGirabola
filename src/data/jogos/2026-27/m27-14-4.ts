@@ -6,6 +6,7 @@ export default defineMatch({
   round: 14,
   homeTeamId: 'primeiromaio',
   awayTeamId: 'wiliete',
-  schedule: { date: '2026-12-13T15:30:00+01:00', stadium: 'Estádio Municipal de Benguela', scheduleStatus: 'official', broadcaster: 'Zsports', source: 'Mapa oficial DCE/ANCAF — 11.ª a 15.ª jornadas (Eng. Valódia), recebido em 29/10/2026' },
+  // Zsports retirada: «sem transmissão tv», Diretor de Competições DCE/ANCAF (Emanuel Valodia, grupo DCE, 07/12/2026); data, hora e estádio sem alteração.
+  schedule: { date: '2026-12-13T15:30:00+01:00', stadium: 'Estádio Municipal de Benguela', scheduleStatus: 'official', source: 'Sem transmissão televisiva (Rádio 5): Diretor de Competições DCE/ANCAF (Emanuel Valodia, grupo DCE, 07/12/2026); Mapa oficial DCE/ANCAF — 11.ª a 15.ª jornadas (Eng. Valódia), recebido em 29/10/2026' },
   // Estádio da lista oficial de estádios das equipas (28/09/2026).
 });
