@@ -8,6 +8,7 @@ export default defineMatch({
   awayTeamId: 'petro',
   // Data e hora 02/12, 18:00 → 24/12 (quinta), 17:00 a pedido do Diretor de Competições DCE/ANCAF (Emanuel Valodia, grupo DCE, 18/11/2026); estádio e transmissão sem alteração.
   // 24/12, 17:00 retirado: «data a anunciar», Diretor de Competições DCE/ANCAF (Emanuel Valodia, 30/11/2026). A data abaixo é só
-  // a última marcada e não é mostrada enquanto `postponed` estiver ativo.
-  schedule: { date: '2026-12-24T17:00:00+01:00', postponed: true, stadium: 'Estádio Nacional de Ombaka', scheduleStatus: 'official', broadcaster: 'Zsports', source: 'Data a anunciar: Diretor de Competições DCE/ANCAF (Emanuel Valodia, 30/11/2026); antes: Diretor de Competições DCE/ANCAF (Emanuel Valodia, grupo DCE, 18/11/2026); antes: Mapa oficial DCE/ANCAF — 11.ª a 15.ª jornadas (Eng. Valódia), recebido em 29/10/2026' },
+  // a última marcada e não era mostrada enquanto `postponed` esteve ativo.
+  // Nova data: quarta 23/12, 15:30, Diretor de Competições DCE/ANCAF (Emanuel Valodia, 07/12/2026); estádio e transmissão sem alteração.
+  schedule: { date: '2026-12-23T15:30:00+01:00', stadium: 'Estádio Nacional de Ombaka', scheduleStatus: 'official', broadcaster: 'Zsports', source: 'Diretor de Competições DCE/ANCAF (Emanuel Valodia, 07/12/2026): quarta 23/12, 15:30; antes: data a anunciar (30/11/2026); Diretor de Competições DCE/ANCAF (Emanuel Valodia, grupo DCE, 18/11/2026); antes: Mapa oficial DCE/ANCAF — 11.ª a 15.ª jornadas (Eng. Valódia), recebido em 29/10/2026' },
 });
