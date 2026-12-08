@@ -2751,6 +2751,23 @@ export const TOP_ASSISTS: PlayerStats[] = PLAYERS
 // ── 6. NOTÍCIAS COMPLETA MOCKS ─────────────────────────────────────
 export const newsMock: NewsArticle[] = [
   {
+    id: 'comunicado-oficial-016-dce-ancaf-2026',
+    title: 'Minuto de silêncio em homenagem a Jorge Macedo no Sagrada Esperança–Petro de Luanda',
+    category: 'Comunicado Oficial',
+    date: '8 dez. 2026',
+    isoDate: '2026-12-08',
+    summary: 'Pelo Comunicado Oficial N.º 016-DCE/ANCAF/2026, a ANCAF autoriza um minuto de silêncio em homenagem a Jorge Macedo, pelos seus contributos como Chefe de Departamento de Futebol, no jogo entre o GD Sagrada Esperança e o Atlético Petróleos de Luanda, da 5.ª jornada da Liga Unitel Girabola 2026-2027.',
+    content: 'Comunicado Oficial N.º 016-DCE/ANCAF/2026\nAssunto: Minuto de Silêncio\nPara: os 16 clubes participantes da Liga Unitel Girabola\nDe: Direção de Competições da ANCAF\nData: Luanda, 8 de dezembro de 2026\n\nA Associação Nacional dos Clubes Angolanos de Futebol (ANCAF) informa que autoriza o cumprimento de um minuto de silêncio em homenagem a Jorge Macedo (pelos seus contributos como Chefe de Departamento de Futebol), no jogo entre o GD Sagrada Esperança e o Atlético Petróleos de Luanda, referente à quinta jornada da Liga Unitel Girabola 2026-2027.\n\nValódia dos Santos\nDiretor de Competições',
+    status: 'published',
+    author: 'Direção de Competições da ANCAF',
+    sourceName: 'ANCAF — Associação Nacional dos Clubes Angolanos de Futebol',
+    sourceUrl: 'https://ancaf.co.ao',
+    publishedAt: '2026-12-08T12:00:00+01:00',
+    documentImages: ['/comunicados/comunicado-016-2026/pagina-1.png'],
+    documentUrl: '/comunicados/comunicado-016-2026/comunicado-oficial-016-dce-ancaf-2026.pdf',
+    documentPages: 1,
+  },
+  {
     id: 'comunicado-dce-ancaf-wiliete-petro-2026-12-07',
     title: 'Wiliete–Petro de Luanda marcado para 23 de dezembro, às 15h30',
     category: 'Comunicado Oficial',

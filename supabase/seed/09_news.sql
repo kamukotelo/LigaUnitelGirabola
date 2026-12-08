@@ -4,6 +4,16 @@
 -- ═════════════════════════════════════════════════════════════════════
 
 insert into public.ancaf_news (id, title, category, date, iso_date, summary, content, status, author, source_name, source_url, published_at, document_images, document_url, ai_assisted) values
+  ('comunicado-oficial-016-dce-ancaf-2026', 'Minuto de silêncio em homenagem a Jorge Macedo no Sagrada Esperança–Petro de Luanda', 'Comunicado Oficial', '2026-12-08T00:00:00.000Z', '2026-12-08', 'Pelo Comunicado Oficial N.º 016-DCE/ANCAF/2026, a ANCAF autoriza um minuto de silêncio em homenagem a Jorge Macedo, pelos seus contributos como Chefe de Departamento de Futebol, no jogo entre o GD Sagrada Esperança e o Atlético Petróleos de Luanda, da 5.ª jornada da Liga Unitel Girabola 2026-2027.', 'Comunicado Oficial N.º 016-DCE/ANCAF/2026
+Assunto: Minuto de Silêncio
+Para: os 16 clubes participantes da Liga Unitel Girabola
+De: Direção de Competições da ANCAF
+Data: Luanda, 8 de dezembro de 2026
+
+A Associação Nacional dos Clubes Angolanos de Futebol (ANCAF) informa que autoriza o cumprimento de um minuto de silêncio em homenagem a Jorge Macedo (pelos seus contributos como Chefe de Departamento de Futebol), no jogo entre o GD Sagrada Esperança e o Atlético Petróleos de Luanda, referente à quinta jornada da Liga Unitel Girabola 2026-2027.
+
+Valódia dos Santos
+Diretor de Competições', 'published', 'Direção de Competições da ANCAF', 'ANCAF — Associação Nacional dos Clubes Angolanos de Futebol', 'https://ancaf.co.ao', '2026-12-08T12:00:00+01:00', '["/comunicados/comunicado-016-2026/pagina-1.png"]'::jsonb, '/comunicados/comunicado-016-2026/comunicado-oficial-016-dce-ancaf-2026.pdf', false),
   ('comunicado-dce-ancaf-wiliete-petro-2026-12-07', 'Wiliete–Petro de Luanda marcado para 23 de dezembro, às 15h30', 'Comunicado Oficial', '2026-12-07T00:00:00.000Z', '2026-12-07', 'A ANCAF oficializou a nova data do jogo da 13.ª jornada entre o Wiliete Sport Clube de Benguela e o Atlético Petróleos de Luanda, inicialmente agendado para 2 de dezembro: a partida joga-se a 23 de dezembro de 2026, às 15h30, no Estádio Nacional de Ombaka, em Benguela.', 'A Associação Nacional de Clubes Angolanos de Futebol (ANCAF) informa aos clubes, órgãos de comunicação social, patrocinadores, parceiros e ao público em geral que o jogo entre o Wiliete Sport Clube de Benguela e o Petro de Luanda, referente à 13.ª jornada da Liga Unitel Girabola 2026/2027, inicialmente agendado para o dia 2 de dezembro de 2026, foi remarcado.
 
 Deste modo, a partida passa a realizar-se no dia 23 de dezembro de 2026, pelas 15h30, no Estádio Nacional de Ombaka, na província de Benguela.
