@@ -2751,6 +2751,23 @@ export const TOP_ASSISTS: PlayerStats[] = PLAYERS
 // ── 6. NOTÍCIAS COMPLETA MOCKS ─────────────────────────────────────
 export const newsMock: NewsArticle[] = [
   {
+    id: 'comunicado-dce-ancaf-wiliete-petro-2026-12-07',
+    title: 'Wiliete–Petro de Luanda marcado para 23 de dezembro, às 15h30',
+    category: 'Comunicado Oficial',
+    date: '7 dez. 2026',
+    isoDate: '2026-12-07',
+    summary: 'A ANCAF oficializou a nova data do jogo da 13.ª jornada entre o Wiliete Sport Clube de Benguela e o Atlético Petróleos de Luanda, inicialmente agendado para 2 de dezembro: a partida joga-se a 23 de dezembro de 2026, às 15h30, no Estádio Nacional de Ombaka, em Benguela.',
+    content: 'A Associação Nacional de Clubes Angolanos de Futebol (ANCAF) informa aos clubes, órgãos de comunicação social, patrocinadores, parceiros e ao público em geral que o jogo entre o Wiliete Sport Clube de Benguela e o Petro de Luanda, referente à 13.ª jornada da Liga Unitel Girabola 2026/2027, inicialmente agendado para o dia 2 de dezembro de 2026, foi remarcado.\n\nDeste modo, a partida passa a realizar-se no dia 23 de dezembro de 2026, pelas 15h30, no Estádio Nacional de Ombaka, na província de Benguela.\n\nA alteração da data visa assegurar as melhores condições de organização e realização do referido encontro, contando a ANCAF com a compreensão e colaboração de todas as partes envolvidas.\n\nLuanda, aos 7 de dezembro de 2026.\n\nA Direção de Competições da ANCAF\nValódia dos Santos, Diretor de Competições',
+    status: 'published',
+    author: 'Direção de Competições da ANCAF',
+    sourceName: 'ANCAF — Associação Nacional dos Clubes Angolanos de Futebol',
+    sourceUrl: 'https://ancaf.co.ao',
+    publishedAt: '2026-12-07T12:00:00+01:00',
+    documentImages: ['/comunicados/comunicado-wiliete-petro-2026-12-07/pagina-1.png'],
+    documentUrl: '/comunicados/comunicado-wiliete-petro-2026-12-07/comunicado-dce-ancaf-wiliete-petro-07-12-2026.pdf',
+    documentPages: 1,
+  },
+  {
     id: 'ancaf-calendario-2-volta-2026-12-02',
     title: '2.ª volta da Liga Unitel Girabola arranca a 16 de janeiro de 2027',
     category: 'Comunicado Oficial',

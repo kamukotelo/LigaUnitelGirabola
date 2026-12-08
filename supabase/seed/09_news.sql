@@ -4,6 +4,16 @@
 -- ═════════════════════════════════════════════════════════════════════
 
 insert into public.ancaf_news (id, title, category, date, iso_date, summary, content, status, author, source_name, source_url, published_at, document_images, document_url, ai_assisted) values
+  ('comunicado-dce-ancaf-wiliete-petro-2026-12-07', 'Wiliete–Petro de Luanda marcado para 23 de dezembro, às 15h30', 'Comunicado Oficial', '2026-12-07T00:00:00.000Z', '2026-12-07', 'A ANCAF oficializou a nova data do jogo da 13.ª jornada entre o Wiliete Sport Clube de Benguela e o Atlético Petróleos de Luanda, inicialmente agendado para 2 de dezembro: a partida joga-se a 23 de dezembro de 2026, às 15h30, no Estádio Nacional de Ombaka, em Benguela.', 'A Associação Nacional de Clubes Angolanos de Futebol (ANCAF) informa aos clubes, órgãos de comunicação social, patrocinadores, parceiros e ao público em geral que o jogo entre o Wiliete Sport Clube de Benguela e o Petro de Luanda, referente à 13.ª jornada da Liga Unitel Girabola 2026/2027, inicialmente agendado para o dia 2 de dezembro de 2026, foi remarcado.
+
+Deste modo, a partida passa a realizar-se no dia 23 de dezembro de 2026, pelas 15h30, no Estádio Nacional de Ombaka, na província de Benguela.
+
+A alteração da data visa assegurar as melhores condições de organização e realização do referido encontro, contando a ANCAF com a compreensão e colaboração de todas as partes envolvidas.
+
+Luanda, aos 7 de dezembro de 2026.
+
+A Direção de Competições da ANCAF
+Valódia dos Santos, Diretor de Competições', 'published', 'Direção de Competições da ANCAF', 'ANCAF — Associação Nacional dos Clubes Angolanos de Futebol', 'https://ancaf.co.ao', '2026-12-07T12:00:00+01:00', '["/comunicados/comunicado-wiliete-petro-2026-12-07/pagina-1.png"]'::jsonb, '/comunicados/comunicado-wiliete-petro-2026-12-07/comunicado-dce-ancaf-wiliete-petro-07-12-2026.pdf', false),
   ('ancaf-calendario-2-volta-2026-12-02', '2.ª volta da Liga Unitel Girabola arranca a 16 de janeiro de 2027', 'Comunicado Oficial', '2026-12-02T00:00:00.000Z', '2026-12-02', 'Depois de uma conferência com os 16 clubes, a ANCAF fixou o arranque da 2.ª volta da Liga Unitel Girabola 2026/2027 para 16 de janeiro de 2027. O calendário detalhado será divulgado mais tarde.', 'Num comunicado oficial (N.º 014-DCE/ANCAF/2026), a Direção de Competições da ANCAF informou que, após uma conferência com os representantes dos 16 clubes participantes, foi alcançado um consenso quanto ao calendário competitivo: a 2.ª volta da Liga Unitel Girabola 2026/2027 arranca a 16 de janeiro de 2027.
 
 Segundo a ANCAF, a decisão visa assegurar as melhores condições organizativas, logísticas e desportivas da prova, bem como a integridade física dos atletas. O calendário detalhado dos jogos da segunda volta será divulgado oportunamente nos canais oficiais da instituição.', 'published', 'Direção de Competições da ANCAF', 'ANCAF', 'https://ancaf.co.ao', null, '["/comunicados/ancaf-calendario-2-volta-2026-12-02/pagina-1.png"]'::jsonb, '/comunicados/ancaf-calendario-2-volta-2026-12-02/comunicado.pdf', false),
