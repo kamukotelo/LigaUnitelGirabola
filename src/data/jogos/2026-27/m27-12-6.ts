@@ -14,6 +14,16 @@ export default defineMatch({
   // Equipa de arbitragem: FCMS «Oficiais da partida» (n.º 96), enviada pelo Diretor de Competições DCE/ANCAF
   // (Emanuel Valodia, 04/12/2026).
   officials: { referee: 'Bernardo Hossi Nangolo', assistants: ['António Emiliano Livongue', 'Adolfo Luís Mutenha'], fourth: 'João Chipombe' },
+  // Resultado e marcadores: captura da Sofascore enviada pelo utilizador (09/12/2026, 19:59). A Sofascore põe o Wiliete
+  // como visitado (o jogo foi em Ombaka); no registo oficial a casa é o Bravos: Bravos 2-1 Wiliete, intervalo 1-1.
+  // «T. Fota» 5' = Fota/Tiago (#15), «Tony Jose» 48' = Toni (#25), Mabululu 34' (#9). A captura mostra um vermelho aos 80'
+  // sem equipa nem jogador: fica de fora até ao relatório do árbitro.
+  result: { status: 'finished', homeScore: 2, awayScore: 1, halfTimeScore: '1-1', updatedAt: '2026-12-09T19:59:00+01:00' },
+  events: [
+    { minute: 5, type: 'goal', team: 'home', player: 'Fota', number: 15, playerId: 'tiago-bravos', detail: '1-0' },
+    { minute: 34, type: 'goal', team: 'away', player: 'Mabululu', number: 9, playerId: 'mabululu-wiliete', detail: '1-1' },
+    { minute: 48, type: 'goal', team: 'home', player: 'Toni', number: 25, playerId: 'fifa-1v0f2v0', detail: '2-1' },
+  ],
   // Escalações e treinadores: Lineup Geral da 12.ª jornada, FC Bravos do Maquis–Wiliete (DCE/ANCAF, 09/12/2026).
   // A folha dá «Abraão» ao n.º 8 e ao n.º 6; nas fichas anteriores o 8 é Ju Cabral e o 6 é Abraão: o 8 fica sem ligação
   // ao plantel até confirmação. A folha indica «Nuno Sumbo» como 4.º árbitro (FCMS n.º 96: João Chipombe); mantém-se o FCMS.
