@@ -11,6 +11,8 @@ export default defineMatch({
   // Equipa de arbitragem: FCMS «Oficiais da partida» (n.º 103), enviada pelo Diretor de Competições DCE/ANCAF
   // (Emanuel Valodia, 04/12/2026).
   officials: { referee: 'Chitano Domingos Francisco', assistants: ['Wilson Valdmiro Ntyamba', 'João Manuel Fula António'], fourth: 'Alzandre Diógenes Muiamba Capola' },
+  // Resultado: captura da Sofascore enviada pelo utilizador (09/12/2026, 11:27): 0-0, intervalo 0-0.
+  result: { status: 'finished', homeScore: 0, awayScore: 0, halfTimeScore: '0-0', updatedAt: '2026-12-09T11:27:00+01:00' },
   // Onze inicial, suplentes e treinadores do «Lineup Geral» oficial da 13.ª jornada (recebido a 08/12/2026); árbitros
   // iguais à nomeação. A ficha não marca capitães. Jairo (#38, Lunda Sul) ainda sem ficha de jogador.
   coaches: { home: 'Maurílio Silva', away: 'Filipe Nzanza' },
