@@ -51,4 +51,9 @@ export default defineMatch({
       { name: 'Bilele', number: 35, position: 'FWD', isStarter: false, playerId: 'bilele-cabinda' },
     ],
   },
+  // Resultado e marcador: texto enviado pelo utilizador (11/12/2026): 1-0, Betinho 51' (g.p.). Betinho (#29, suplente na ficha).
+  result: { status: 'finished', homeScore: 1, awayScore: 0, halfTimeScore: '0-0', updatedAt: '2026-12-11T18:00:00+01:00' },
+  events: [
+    { minute: 51, type: 'goal', team: 'home', player: 'Betinho', number: 29, playerId: 'fifa-1k0sa99', detail: 'Grande penalidade · 1-0' },
+  ],
 });
