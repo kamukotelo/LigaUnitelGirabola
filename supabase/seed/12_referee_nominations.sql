@@ -126,5 +126,7 @@ insert into public.ancaf_referee_nominations (season_id, round, match_id, refere
   ('2026-27', 13, 'm27-13-2', 'Paulo Sérgio Moreira', '["Segunda Chisseque Francisco","Lídio Chicomo Cuimbra"]'::jsonb, 'Bernardo Kenge Mário'),
   ('2026-27', 13, 'm27-13-6', 'Chitano Domingos Francisco', '["Wilson Valdmiro Ntyamba","João Manuel Fula António"]'::jsonb, 'Alzandre Diógenes Muiamba Capola'),
   ('2026-27', 14, 'm27-14-6', 'Bernardo Kenge Mário', '["Pedro Domingos de Andrade Micolo","João Manuel Fula António"]'::jsonb, 'Sanda Mateus Miguel Kitu'),
-  ('2026-27', 14, 'm27-14-2', 'Edson António Esoko', '["Jerson Emiliano dos Santos","Carlos Pereira Gabriel"]'::jsonb, 'António Domingos Miguel')
+  ('2026-27', 14, 'm27-14-2', 'Edson António Esoko', '["Jerson Emiliano dos Santos","Carlos Pereira Gabriel"]'::jsonb, 'António Domingos Miguel'),
+  ('2026-27', 14, 'm27-14-3', 'Donaciano Mulumba', '["Alzandre Diógenes Muiamba Capola","Manuel Dulo Cabaça"]'::jsonb, 'Nelson João Milagre'),
+  ('2026-27', 14, 'm27-14-7', 'Bernardo Kenge Mário', '["João Manuel Fula António","António Domingos Miguel"]'::jsonb, 'Sabino Garcez de Sousa de Carvalho')
 on conflict (match_id) do update set season_id = excluded.season_id, round = excluded.round, referee = excluded.referee, assistants = excluded.assistants, fourth_official = excluded.fourth_official;
