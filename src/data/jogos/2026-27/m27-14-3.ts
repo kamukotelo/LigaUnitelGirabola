@@ -61,6 +61,8 @@ export default defineMatch({
   // Resultado, golos e cartões: informe «Final de jogo» enviado pelo utilizador (12/12/2026): 0-4, Jó Paciência 18' e 59',
   // Bayala 31', Benarfa 67'. Cartões a confirmar no Relatório do Árbitro. O informe não diz a equipa de Mbali Cem
   // (#8, suplente do Kabuscorp na ficha). Osvaldo Roque é o treinador do Libolo. Intervalo deduzido dos minutos (0-2).
+  // O Relatório pré-jogo FCMS n.º 106 (folha enviada pelo utilizador, 12/12/2026) tem «A» à mão em Daniel Kilola (#15),
+  // Mbali Mongbongo Sem (#8), Diógenes Capemba João (#32) e Amado Tiago Marques Haidara (#18): bate com os amarelos do informe.
   result: { status: 'finished', homeScore: 0, awayScore: 4, halfTimeScore: '0-2', updatedAt: '2026-12-12T17:00:00+01:00' },
   events: [
     { minute: 18, type: 'goal', team: 'away', player: 'Jó Paciência', number: 19, playerId: 'fifa-1jm8hd7', detail: '0-1' },

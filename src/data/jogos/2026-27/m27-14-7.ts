@@ -57,4 +57,12 @@ export default defineMatch({
       { name: 'Kulica', number: 39, position: 'MID', isStarter: false, playerId: 'fifa-1scqy89' },
     ],
   },
+  // Resultado e marcadores: captura da app de resultados enviada pelo utilizador (12/12/2026, 17:54): 3-0, intervalo 1-0,
+  // «A. d. S. Paxe» 45'+2 (Paxe, #19), «D. Tshibamba» 72' e 75' (Dagó, #17). A confirmar no relatório do árbitro.
+  result: { status: 'finished', homeScore: 3, awayScore: 0, halfTimeScore: '1-0', updatedAt: '2026-12-12T17:30:00+01:00' },
+  events: [
+    { minute: 47, type: 'goal', team: 'home', player: 'Paxe', number: 19, playerId: 'fifa-1pxu511', detail: "45'+2 · 1-0" },
+    { minute: 72, type: 'goal', team: 'home', player: 'Dagó', number: 17, playerId: 'dago-tshibamba', detail: '2-0' },
+    { minute: 75, type: 'goal', team: 'home', player: 'Dagó', number: 17, playerId: 'dago-tshibamba', detail: '3-0' },
+  ],
 });
