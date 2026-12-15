@@ -4,8 +4,8 @@
 -- ═════════════════════════════════════════════════════════════════════
 
 insert into public.ancaf_player_season_stats (season_id, player_id, goals, assists, appearances, yellow_cards, red_cards) values
+  ('2026-27', 'dago-tshibamba', 10, 0, 14, 4, 0),
   ('2026-27', 'mabululu-wiliete', 10, 0, 12, 0, 0),
-  ('2026-27', 'dago-tshibamba', 8, 0, 13, 4, 0),
   ('2026-27', 'melono-sagrada', 8, 0, 12, 2, 0),
   ('2026-27', 'fifa-1jm8hd7', 6, 0, 11, 0, 0),
   ('2026-27', 'lito-bravos', 6, 0, 11, 1, 0),

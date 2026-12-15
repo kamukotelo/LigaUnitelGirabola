@@ -4,8 +4,8 @@ import type { SeasonDerivedStats } from '../tipos';
 
 export const SEASON_DERIVED_STATS_2026_27: SeasonDerivedStats = {
   scorers: [
+    { id: 'dago-tshibamba', name: 'Dagó', club: 'CD 1.º de Agosto', teamId: 'dago', position: 'Avançado', goals: 10, appearances: 14 },
     { id: 'mabululu-wiliete', name: 'Mabululu', club: 'Wiliete de Benguela', teamId: 'wiliete', position: 'Avançado', goals: 10, appearances: 12 },
-    { id: 'dago-tshibamba', name: 'Dagó', club: 'CD 1.º de Agosto', teamId: 'dago', position: 'Avançado', goals: 8, appearances: 13 },
     { id: 'melono-sagrada', name: 'Dala', club: 'Sagrada Esperança', teamId: 'sagrada', position: 'Avançado', goals: 8, appearances: 12 },
     { id: 'fifa-1jm8hd7', name: 'Jó Paciência', club: 'Kabuscorp SC', teamId: 'kabuscorp', position: 'Avançado', goals: 6, appearances: 11 },
     { id: 'lito-bravos', name: 'Lito', club: 'Bravos do Maquis', teamId: 'bravos', position: 'Avançado', goals: 6, appearances: 11 },
