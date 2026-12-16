@@ -263,6 +263,37 @@ const FC_LUANDA_PHOTO_IDS = [
   'fifa-1malhf8', // #31 Kano
 ] as const;
 
+// Bravos do Maquis — fotos «ATLETAS» enviadas pelo clube a 16/12/2026, com o nome de
+// guerra no ficheiro, ligadas pelo nome e número das fichas de jogo. Sem página no
+// portal: Abel, Buchinho, Dos Santos, Estevão, Jonh, Lizandro e Rafael.
+const BRAVOS_PHOTO_IDS = [
+  'denilson-bravos',      // #2 Danilson
+  'agnaldo-bravos',       // #3 Aguinaldo
+  'caiser-bravos',        // #5 Caiser
+  'abrao-bravos',         // #6 Abraão
+  'cueta-bravos',         // #7 Cueta
+  'ju-cabral-bravos',     // #8 Jú Cabral
+  'fifa-1mrrva5',         // #9 Gelson
+  'higino-bravos',        // #10 Higino
+  'saidi-bravos',         // #12 Saidy
+  'tiago-bravos',         // #15 Tiago (Fota)
+  'fifa-1mrrs47',         // #16 Osah
+  'eduwine-bravos',       // #17 Edwuini
+  'antonio-lopes-bravos', // #18 Lopes
+  'jorginho-bravos',      // #19 Jorginho
+  'bani-bravos',          // #20 Bani
+  'fifa-1mqv606',         // #21 André
+  'nathan-bravos',        // #22 Nathan
+  'lito-bravos',          // #23 Lito
+  'caprego-bravos',       // #24 Caprego
+  'fifa-1v0f2v0',         // #25 Toni
+  'manico-bravos',        // #26 Manico
+  'dabanda-bravos',       // #27 Dabanda
+  'gladilson-bravos',     // #28 Gladilson
+  'fifa-1m8y3d4',         // #29 Milson
+  'fifa-1k0rpz2',         // Bruno Trindade
+] as const;
+
 export const PLAYER_PHOTOS: Readonly<Record<string, string>> = Object.fromEntries([
   ...KABUSCORP_PHOTO_IDS.map((id) => [id, `/players/kabuscorp/${id}.jpg`]),
   ...LUNDA_SUL_PHOTO_IDS.map((id) => [id, `/players/lundasul/${id}.jpg`]),
@@ -272,6 +303,9 @@ export const PLAYER_PHOTOS: Readonly<Record<string, string>> = Object.fromEntrie
   ...FC_LUANDA_PHOTO_IDS.map((id) => [id, `/players/fcluanda/${id}.jpg`]),
   ...HUILA_PHOTO_IDS.map((id) => [id, `/players/desphuila/${id}.jpg`]),
   ...SAO_SALVADOR_PHOTO_IDS.map((id) => [id, `/players/saosalvador/${id}.jpg`]),
+  ...BRAVOS_PHOTO_IDS.map((id) => [id, `/players/bravos/${id}.jpg`]),
+  // «Tony» (#25) tem um registo à parte nas fichas de jogo: é o Toni (António José).
+  ['tony-bravos', '/players/bravos/fifa-1v0f2v0.jpg'],
   // Beni Papel tem ainda um registo à parte nas fichas de jogo: é o #7 Batomene.
   ['beni-papel-saosalvador', '/players/saosalvador/fifa-1k1sev5.jpg'],
 ]);
@@ -351,12 +385,24 @@ const FC_LUANDA_STAFF_PHOTO_MA_IDS = [
   '008007F02', // Lourdes Sicato — fisioterapeuta
 ] as const;
 
+// Bravos do Maquis — «Direção técnica» enviada pelo clube a 16/12/2026. Pedro Jorge
+// (treinador de guarda-redes), Fernando Caetano (o clube indica fisioterapeuta),
+// José Jongolo (equipamentos) e Samba (departamento de futebol) têm licença; os
+// restantes entram pela lista do clube (STAFF_PHOTOS_BY_NAME).
+const BRAVOS_STAFF_PHOTO_MA_IDS = [
+  '000706M71', // Pedro Jorge Neto — treinador de guarda-redes
+  '000551M75', // Fernando Afonso Caetano
+  '000713M87', // José Jongolo — técnico de equipamentos
+  '000710M75', // Samba — departamento de futebol
+] as const;
+
 export const STAFF_PHOTOS: Readonly<Record<string, string>> = Object.fromEntries([
   ...KABUSCORP_STAFF_PHOTO_MA_IDS.map((maId) => [maId, `/staff/kabuscorp/${maId.toLowerCase()}.jpg`]),
   ...LUNDA_SUL_STAFF_PHOTO_MA_IDS.map((maId) => [maId, `/staff/lundasul/${maId.toLowerCase()}.jpg`]),
   ...FC_LUANDA_STAFF_PHOTO_MA_IDS.map((maId) => [maId, `/staff/fcluanda/${maId.toLowerCase()}.jpg`]),
   ...SAO_SALVADOR_STAFF_PHOTO_MA_IDS.map((maId) => [maId, `/staff/saosalvador/${maId.toLowerCase()}.jpg`]),
   ...HUILA_STAFF_PHOTO_MA_IDS.map((maId) => [maId, `/staff/desphuila/${maId.toLowerCase()}.jpg`]),
+  ...BRAVOS_STAFF_PHOTO_MA_IDS.map((maId) => [maId, `/staff/bravos/${maId.toLowerCase()}.jpg`]),
 ]);
 
 /**
@@ -366,6 +412,21 @@ export const STAFF_PHOTOS: Readonly<Record<string, string>> = Object.fromEntries
 const STAFF_PHOTOS_BY_NAME: Readonly<Record<string, string>> = {
   'lundasul:Cleverson Silva': '/staff/lundasul/maurilio-silva.jpg',
   'lundasul:Ricardo Alexandre de Paulo Vieira': '/staff/lundasul/ricardo-vieira.jpg',
+  // Bravos do Maquis — «Direção técnica» enviada pelo clube a 16/12/2026.
+  'bravos:Sandro Mendes': '/staff/bravos/sandro-mendes.jpg',
+  'bravos:Marcos': '/staff/bravos/marcos.jpg',
+  'bravos:Alex': '/staff/bravos/alex.jpg',
+  'bravos:Rui Beja': '/staff/bravos/rui-beja.jpg',
+  'bravos:Rotano': '/staff/bravos/rotano.jpg',
+  'bravos:Lourenço Job': '/staff/bravos/lourenco-job.jpg',
+  'bravos:Dana': '/staff/bravos/dana.jpg',
+  'bravos:Paulo Tomás': '/staff/bravos/paulo-tomas.jpg',
+  'bravos:Lorena Gonçalves': '/staff/bravos/lorena-goncalves.jpg',
+  'bravos:Benvindo': '/staff/bravos/benvindo.jpg',
+  'bravos:Faustino Lemos': '/staff/bravos/faustino-lemos.jpg',
+  'bravos:Betinho': '/staff/bravos/betinho.jpg',
+  'bravos:José Barraca Dembo': '/staff/bravos/jose-barraca-dembo.jpg',
+  'bravos:Cláudia Soares': '/staff/bravos/claudia-soares.jpg',
 };
 
 export function getStaffPhoto(teamId: string, member: { name: string; maId?: string }): string | undefined {
@@ -388,6 +449,7 @@ export const CLUB_PRESIDENT_PHOTOS: Readonly<Record<string, string>> = {
   fcluanda: STAFF_PHOTOS['007496M57'],   // Paulino Silva (14/10/2026)
   saosalvador: STAFF_PHOTOS['009030M73'], // Manuel Moniz «Vici» (14/10/2026)
   desphuila: '/presidents/desphuila.jpg', // Lucas Francisco Ndjongo (14/10/2026)
-  // Por receber: petro, wiliete, bravos, sagrada, interclube,
+  bravos: '/presidents/bravos.jpg',       // Agrione Manuel (16/12/2026)
+  // Por receber: petro, wiliete, sagrada, interclube,
   // libolo, lobito, cabinda, primeiromaio, caala.
 };

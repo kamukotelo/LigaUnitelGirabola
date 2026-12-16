@@ -2635,6 +2635,23 @@ const CLUB_LISTED_STAFF_2026_27: Readonly<Record<string, Array<{ name: string; r
     { name: 'Cleverson Silva', role: 'HDCH', nationality: 'Brazil', maId: '001204M69' }, // «Maurílio Silva» nas fichas de jogo
     { name: 'Ricardo Alexandre de Paulo Vieira', role: 'PTNR', nationality: 'Brazil', maId: '009077M76' },
   ],
+  // Bravos do Maquis — «Direção técnica» enviada pelo clube a 16/12/2026 (sem número de licença).
+  bravos: [
+    { name: 'Sandro Mendes', role: 'HDCH', nationality: '' },
+    { name: 'Marcos', role: 'ASCH', nationality: '' },
+    { name: 'Alex', role: 'GKCH', nationality: '' },
+    { name: 'Rui Beja', role: 'Preparador físico', nationality: '' },
+    { name: 'Rotano', role: 'Médico', nationality: '' },
+    { name: 'Lourenço Job', role: 'Massagista', nationality: '' },
+    { name: 'Dana', role: 'Responsável de equipamentos', nationality: '' },
+    { name: 'Paulo Tomás', role: 'Secretário técnico', nationality: '' },
+    { name: 'Lorena Gonçalves', role: 'Nutricionista', nationality: '' },
+    { name: 'Benvindo', role: 'Técnico de scouting', nationality: '' },
+    { name: 'Faustino Lemos', role: 'Comunicação e marketing', nationality: '' },
+    { name: 'Betinho', role: 'Diretor para o futebol', nationality: '' },
+    { name: 'José Barraca Dembo', role: 'Vice-presidente para o futebol', nationality: '' },
+    { name: 'Cláudia Soares', role: 'Secretária-geral', nationality: '' },
+  ],
   // GD Sagrada Esperança — staff da lista de licenças enviada a 06/11/2026 (função por confirmar).
   sagrada: [
     { name: 'Quintas Caetano', role: '', nationality: '', maId: '001143M77' },
