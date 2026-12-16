@@ -294,6 +294,40 @@ const BRAVOS_PHOTO_IDS = [
   'fifa-1k0rpz2',         // Bruno Trindade
 ] as const;
 
+// Académica do Lobito — fotos dos atletas enviadas pelo clube a 16/12/2026, com a
+// alcunha no ficheiro, ligadas pelo nome completo da «Lista dos Atletas» (09/12/2026).
+// Sem página no portal: Anjo, Didi, Valdez, Guilherme Neto, Chonene, Bem Vindo e
+// Oldair. Por confirmar com o clube: «ISAAC» e «ISAAC Jr» (Isaac Pinto / Isaac Vidal).
+const LOBITO_PHOTO_IDS = [
+  'quiteque-lobito',     // Mutú — António Ngola Quiteque
+  'antonio-lobito',      // Bebucho — António Silvio Morais
+  'dialanda-lobito',     // Gui Tomás — Dialanda Bernanguidoco («GUI NEYMAR»)
+  'elieve-lobito',       // Elieve — Elieve Francisco Duarte
+  'ezequiel-lobito',     // Higino — Ezequiel Paulo Julião
+  'fifa-1nyjxj8',        // Fernando — Fernando Elias Kachikapa
+  'kaporal',             // Florentino — Florentino Vasco Gomes Matemba
+  'fifa-1jrj1l5',        // Muenho — Gervásio Domingos Calela
+  'guilherme-lobito',    // Gui — Guilherme Alberto Muhango (GR, «GUI MUHONGO»)
+  'januario-lobito',     // Cachi — Januário da Cruz Sesa
+  'joao-chimema-lobito', // Junior — João Chimema
+  'joaquim-lobito',      // Chico Papel — Joaquim Francisco Cambanda
+  'joel-lobito',         // Joel — Joel Manzambi Kibango Jorge
+  'jorge-28-lobito',     // Jô — Jorge Umba Baião
+  'leonel-lobito',       // Sistema — José Keta Gonga
+  'fifa-1m79nl1',        // Leonel — Leonel Augusto Mateus Lemos
+  'lourenco-lobito',     // Lourenço — Lourenço Cambiombo Sapalo Adriano
+  'fifa-1l60xh8',        // Luizinho — Luís Nfumaiasoka Miguel Panda
+  'manuel-lobito',       // Manilson — Manuel Pereira Londaka
+  'fifa-1nc8yh3',        // Farrada — Maurício Mwatenda Lucas
+  'sabones-lobito',      // Sabonês — Miguel Cassanga Sabones
+  'miguel-lobito',       // Panzo — Miguel dos Santos
+  'nanga-lobito',        // Manú — Nanga João Manuel
+  'rosario-lobito',      // Rosário — Rosário Adão da Costa Cavanda
+  'caxito-lobito',       // Caxito — Sebastião Simba Buangi
+  'fifa-1l13q80',        // Jojó — Serafim Paulina Mapussa
+  'wilson-david-lobito', // Wilson — Wilson David
+] as const;
+
 export const PLAYER_PHOTOS: Readonly<Record<string, string>> = Object.fromEntries([
   ...KABUSCORP_PHOTO_IDS.map((id) => [id, `/players/kabuscorp/${id}.jpg`]),
   ...LUNDA_SUL_PHOTO_IDS.map((id) => [id, `/players/lundasul/${id}.jpg`]),
@@ -304,6 +338,7 @@ export const PLAYER_PHOTOS: Readonly<Record<string, string>> = Object.fromEntrie
   ...HUILA_PHOTO_IDS.map((id) => [id, `/players/desphuila/${id}.jpg`]),
   ...SAO_SALVADOR_PHOTO_IDS.map((id) => [id, `/players/saosalvador/${id}.jpg`]),
   ...BRAVOS_PHOTO_IDS.map((id) => [id, `/players/bravos/${id}.jpg`]),
+  ...LOBITO_PHOTO_IDS.map((id) => [id, `/players/lobito/${id}.jpg`]),
   // «Tony» (#25) tem um registo à parte nas fichas de jogo: é o Toni (António José).
   ['tony-bravos', '/players/bravos/fifa-1v0f2v0.jpg'],
   // Beni Papel tem ainda um registo à parte nas fichas de jogo: é o #7 Batomene.
