@@ -431,6 +431,26 @@ const BRAVOS_STAFF_PHOTO_MA_IDS = [
   '000710M75', // Samba — departamento de futebol
 ] as const;
 
+// Académica do Lobito — fotos dos oficiais enviadas pelo clube a 16/12/2026, com o nome
+// no ficheiro, ligadas pela «Lista Oficiais» (09/12/2026). Os que não têm licença
+// entram pela lista do clube (STAFF_PHOTOS_BY_NAME).
+const LOBITO_STAFF_PHOTO_MA_IDS = [
+  '000571M69', // Luís Borges — presidente de direção
+  '002013M64', // Fernando Luciano Hossi — vice-presidente para o desporto
+  '002004M68', // Carlos José Paulino — vice-presidente para a área jurídica
+  '000569M72', // António David Almeida «Barata» — diretor-geral
+  '008956M88', // Edson Zeferino André — diretor de comunicação e imagem
+  '000570M84', // Filemó Massinga — diretor desportivo
+  '000636M79', // Eliseu Martins — oficial de segurança
+  '000626M84', // Félix Sangueve Calueio «Idu» — staff administrativo
+  '008957M86', // David Faria Cigarro — técnico de equipamento
+  '000506M85', // Carlos Sambaka «Pikó» — treinador de guarda-redes
+  '000597M66', // Victor Manuel Pocoto — staff médico
+  '000600M70', // Gabriel Vissoka «Gabi» — staff médico
+  '005518M03', // António Catumbela Eurico «Mirito» — staff médico
+  '000599M82', // Domingos Luvuli Abel «Paulo» — seccionista (ficheiro «Mingo Weda»)
+] as const;
+
 export const STAFF_PHOTOS: Readonly<Record<string, string>> = Object.fromEntries([
   ...KABUSCORP_STAFF_PHOTO_MA_IDS.map((maId) => [maId, `/staff/kabuscorp/${maId.toLowerCase()}.jpg`]),
   ...LUNDA_SUL_STAFF_PHOTO_MA_IDS.map((maId) => [maId, `/staff/lundasul/${maId.toLowerCase()}.jpg`]),
@@ -438,6 +458,7 @@ export const STAFF_PHOTOS: Readonly<Record<string, string>> = Object.fromEntries
   ...SAO_SALVADOR_STAFF_PHOTO_MA_IDS.map((maId) => [maId, `/staff/saosalvador/${maId.toLowerCase()}.jpg`]),
   ...HUILA_STAFF_PHOTO_MA_IDS.map((maId) => [maId, `/staff/desphuila/${maId.toLowerCase()}.jpg`]),
   ...BRAVOS_STAFF_PHOTO_MA_IDS.map((maId) => [maId, `/staff/bravos/${maId.toLowerCase()}.jpg`]),
+  ...LOBITO_STAFF_PHOTO_MA_IDS.map((maId) => [maId, `/staff/lobito/${maId.toLowerCase()}.jpg`]),
 ]);
 
 /**
@@ -462,6 +483,12 @@ const STAFF_PHOTOS_BY_NAME: Readonly<Record<string, string>> = {
   'bravos:Betinho': '/staff/bravos/betinho.jpg',
   'bravos:José Barraca Dembo': '/staff/bravos/jose-barraca-dembo.jpg',
   'bravos:Cláudia Soares': '/staff/bravos/claudia-soares.jpg',
+  // Académica do Lobito — «Lista Oficiais» enviada pelo clube (09/12/2026), sem licença.
+  'lobito:Agostinho Tramagal': '/staff/lobito/agostinho-tramagal.jpg',
+  'lobito:Guilherme do Carmo Pedro': '/staff/lobito/guilherme-do-carmo-pedro.jpg',
+  'lobito:Feliciana Josefa Jamba': '/staff/lobito/feliciana-jamba.jpg',
+  'lobito:Félix Evaristo': '/staff/lobito/felix-evaristo.jpg',
+  'lobito:Florentino Calei Aurélio': '/staff/lobito/florentino-calei-aurelio.jpg',
 };
 
 export function getStaffPhoto(teamId: string, member: { name: string; maId?: string }): string | undefined {
@@ -485,6 +512,7 @@ export const CLUB_PRESIDENT_PHOTOS: Readonly<Record<string, string>> = {
   saosalvador: STAFF_PHOTOS['009030M73'], // Manuel Moniz «Vici» (14/10/2026)
   desphuila: '/presidents/desphuila.jpg', // Lucas Francisco Ndjongo (14/10/2026)
   bravos: '/presidents/bravos.jpg',       // Agrione Manuel (16/12/2026)
+  lobito: STAFF_PHOTOS['000571M69'],      // Luís Borges (16/12/2026)
   // Por receber: petro, wiliete, sagrada, interclube,
-  // libolo, lobito, cabinda, primeiromaio, caala.
+  // libolo, cabinda, primeiromaio, caala.
 };

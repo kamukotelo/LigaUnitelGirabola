@@ -363,7 +363,7 @@ export const TEAMS: Team[] = [
   { id: 'interclube', name: 'GD Interclube', officialName: 'Grupo Desportivo Interclube', shortName: 'INT', logoUrl: TEAM_CRESTS['interclube'], city: 'Luanda', stadium: 'Estádio 22 de Junho', stadiumCapacity: 8000, founded: 1976, colors: 'Azul e Branco', coach: 'Divaldo da Silva Teixeira Alves', president: 'Alexandre Canelas', nickname: 'Polícias', website: 'https://www.interclube.co.ao', colorsHex: ['#00529B', '#FFFFFF'], kits: [{ label: 'Principal', colors: ['#00529B', '#FFFFFF'] }, { label: 'Secundário', colors: ['#FFFFFF', '#00529B'] }], dataStatus: 'Atualizado', dataUpdatedAt: '2026-08-31' },
   { id: 'lundasul', name: 'Desportivo da Lunda Sul', officialName: 'Clube Desportivo da Lunda-Sul', shortName: 'DLS', logoUrl: TEAM_CRESTS['lundasul'], city: 'Saurimo', stadium: 'Estádio do Sagrada Esperança', stadiumCapacity: 7000, founded: 2020, colors: 'Verde e Amarelo', coach: 'Maurílio Silva', president: 'Miguel da Silva «Ipwupwu»', nickname: 'Tchianda', colorsHex: ['#008751', '#F9C304'], kits: [{ label: 'Principal', colors: ['#008751', '#F9C304'] }, { label: 'Secundário', colors: ['#F9C304', '#008751'] }], dataStatus: 'Atualizado', dataUpdatedAt: '2026-08-31' },
   { id: 'libolo', name: 'Recreativo do Libolo', officialName: 'Clube Recreativo e Desportivo do Libolo', shortName: 'CRL', logoUrl: TEAM_CRESTS['libolo'], city: 'Calulo', stadium: 'Estádio Mário Pacheco', stadiumCapacity: 10000, founded: 1942, colors: 'Laranja e Azul', coach: 'Osvaldo Roque Gonçalves da Cruz', president: 'João Pereira', nickname: 'Libolenses', colorsHex: ['#FF6600', '#00529B'], kits: [{ label: 'Principal', colors: ['#FF6600', '#00529B'] }, { label: 'Secundário', colors: ['#00529B', '#FF6600'] }], dataStatus: 'Atualizado', dataUpdatedAt: '2026-08-31' },
-  { id: 'lobito', name: 'Académica do Lobito', officialName: 'Académica Petróleos Clube do Lobito', shortName: 'ACA', logoUrl: TEAM_CRESTS['lobito'], city: 'Lobito', stadium: 'Estádio Nacional de Ombaka', stadiumCapacity: 35000, founded: 1970, colors: 'Preto e Branco', coach: 'José Silvestre Pereira Jorge', president: 'Luís Borges', nickname: 'Estudantes', colorsHex: ['#000000', '#FFFFFF'], kits: [{ label: 'Principal', colors: ['#000000', '#FFFFFF'] }, { label: 'Secundário', colors: ['#FFFFFF', '#000000'] }], dataStatus: 'Atualizado', dataUpdatedAt: '2026-08-31' },
+  { id: 'lobito', name: 'Académica do Lobito', officialName: 'Académica Petróleos Clube do Lobito', shortName: 'ACA', logoUrl: TEAM_CRESTS['lobito'], city: 'Lobito', stadium: 'Estádio Nacional de Ombaka', stadiumCapacity: 35000, founded: 1970, colors: 'Preto e Branco', coach: 'Agostinho Tramagal', president: 'Luís Borges', nickname: 'Estudantes', colorsHex: ['#000000', '#FFFFFF'], kits: [{ label: 'Principal', colors: ['#000000', '#FFFFFF'] }, { label: 'Secundário', colors: ['#FFFFFF', '#000000'] }], dataStatus: 'Atualizado', dataUpdatedAt: '2026-08-31' },
   { id: 'saosalvador', name: 'São Salvador', officialName: 'São Salvador do Kongo Futebol Clube', shortName: 'SSK', logoUrl: TEAM_CRESTS['saosalvador'], city: 'Mbanza Kongo', stadium: 'Estádio Álvaro Buta', stadiumCapacity: 5000, founded: 1999, colors: 'Azul e Amarelo', coach: 'Silva Kussanda', president: 'Moniz Manuel', nickname: 'Kongos', colorsHex: ['#00529B', '#F9C304'], kits: [{ label: 'Principal', colors: ['#00529B', '#F9C304'] }, { label: 'Secundário', colors: ['#F9C304', '#00529B'] }], dataStatus: 'Atualizado', dataUpdatedAt: '2026-08-10' },
   { id: 'cabinda', name: 'FC Cabinda', officialName: 'Futebol Clube de Cabinda', shortName: 'FCC', logoUrl: TEAM_CRESTS['cabinda'], city: 'Cabinda', stadium: 'Estádio do Tafe', stadiumCapacity: 9000, founded: 2005, colors: 'Azul e Branco', coach: 'Luciano Capoco', president: 'Raimundo Almeida', nickname: 'Gorilas do Norte', colorsHex: ['#00529B', '#FFFFFF'], kits: [{ label: 'Principal', colors: ['#00529B', '#FFFFFF'] }, { label: 'Secundário', colors: ['#FFFFFF', '#00529B'] }], dataStatus: 'Atualizado', dataUpdatedAt: '2026-10-11' },
   { id: 'primeiromaio', name: 'Estrela 1.º de Maio', officialName: 'Estrela Clube Primeiro de Maio', shortName: 'MAI', logoUrl: TEAM_CRESTS['primeiromaio'], city: 'Benguela', stadium: 'Estádio Municipal de Benguela', stadiumCapacity: 10000, founded: 1981, colors: 'Vermelho e Branco', coach: 'Mavi Lopes', president: 'Tony Santos', nickname: 'Proletários', colorsHex: ['#D21515', '#FFFFFF'], kits: [{ label: 'Principal', colors: ['#D21515', '#FFFFFF'] }, { label: 'Secundário', colors: ['#FFFFFF', '#D21515'] }], dataStatus: 'Atualizado', dataUpdatedAt: '2026-10-11' },
@@ -2517,9 +2517,16 @@ const OFFICIAL_STAFF_ROLE_BY_MA_ID_2026_27: Readonly<Record<string, string>> = {
   '000850M86': 'Oficial da equipa',         // Alfredo Calunganga
   '000847M87': 'Oficial da equipa',         // Sidney
   '000828M64': 'Oficial da equipa',         // Ezequias
-  // Académica do Lobito
-  '000569M72': 'Oficial da equipa',         // António David Almeida
-  '002013M64': 'Oficial da equipa',         // Fernando Luciano Hossi
+  // Académica do Lobito — funções da «Lista Oficiais» enviada pelo clube (09/12/2026)
+  '000571M69': 'Presidente de direção',               // Luís Borges
+  '002013M64': 'Vice-presidente para o desporto',     // Fernando Luciano Hossi
+  '002004M68': 'Vice-presidente para a área jurídica', // Carlos José Paulino
+  '000569M72': 'Diretor-geral',                       // António David Almeida «Barata»
+  '008956M88': 'Diretor de comunicação e imagem',     // Edson Zeferino André
+  '000570M84': 'Diretor desportivo',                  // Filemó Massinga
+  '000636M79': 'Oficial de segurança',                // Eliseu Martins
+  '000626M84': 'Staff administrativo',                // Félix Sangueve Calueio «Idu»
+  '000599M82': 'Seccionista',                         // Domingos Luvuli Abel «Paulo»
   // Bravos do Maquis
   '003018M81': 'Oficial da equipa',         // Belo Chanhi
   '000702M85': 'Oficial da equipa',         // Ilunga
@@ -2555,6 +2562,8 @@ const OFFICIAL_STAFF_REMOVED_MA_IDS_2026_27: ReadonlySet<string> = new Set([
   '000796M73', // Águas da Silva (Estrela 1.º de Maio) — substituído por Mavi Lopes (Lineup Geral da 6.ª jornada, 11/10/2026)
   '008885M71', // João Pedro Ramos Borges Sousa (Petro de Luanda) — ex-treinador principal (exclusão pedida a 06/11/2026)
   '008886M83', // Rafael Garcia Tonioli Defendi (Petro de Luanda) — ex-treinador de guarda-redes (exclusão pedida a 06/11/2026)
+  '000510M65', // José Silvestre Pereira Jorge «Silvestre Pelé» (Académica) — fora da «Lista Oficiais» do clube (09/12/2026); Agostinho Tramagal treina desde a 12.ª jornada
+  '003057M95', // Felício Campo Serrote (Académica) — fora da «Lista Oficiais» do clube (09/12/2026)
 ]);
 
 const OFFICIAL_STAFF_ROLE_LABELS: Readonly<Record<string, string>> = {
@@ -2651,6 +2660,14 @@ const CLUB_LISTED_STAFF_2026_27: Readonly<Record<string, Array<{ name: string; r
     { name: 'Betinho', role: 'Diretor para o futebol', nationality: '' },
     { name: 'José Barraca Dembo', role: 'Vice-presidente para o futebol', nationality: '' },
     { name: 'Cláudia Soares', role: 'Secretária-geral', nationality: '' },
+  ],
+  // Académica do Lobito — «Lista Oficiais» enviada pelo clube (09/12/2026), sem número de licença.
+  lobito: [
+    { name: 'Agostinho Tramagal', role: 'HDCH', nationality: '' },           // José Alberto Agostinho
+    { name: 'Guilherme do Carmo Pedro', role: 'ASCH', nationality: '' },
+    { name: 'Feliciana Josefa Jamba', role: 'Vice-presidente para a administração e finanças', nationality: '' },
+    { name: 'Félix Evaristo', role: 'Relações públicas', nationality: '' },  // «Jamaica»
+    { name: 'Florentino Calei Aurélio', role: 'Oficial de segurança', nationality: '' }, // «Dino Calei»
   ],
   // GD Sagrada Esperança — staff da lista de licenças enviada a 06/11/2026 (função por confirmar).
   sagrada: [
