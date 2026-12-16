@@ -59,4 +59,12 @@ export default defineMatch({
       { name: 'Sandro', number: 37, position: 'MID', isStarter: false, playerId: 'fifa-1jrkqx3' },
     ],
   },
+  // Resultado e marcadores: captura de app de resultados enviada pelo utilizador (16/12/2026, 20:02): Wiliete 2-0 Interclube,
+  // intervalo 1-0, Julinho 24' e «Ningui» 85'. «Ningui» = Ning (#25, suplente na ficha). Sem cartões nem substituições
+  // até chegar o Relatório do Árbitro.
+  result: { status: 'finished', homeScore: 2, awayScore: 0, halfTimeScore: '1-0', updatedAt: '2026-12-16T20:02:00+01:00' },
+  events: [
+    { minute: 24, type: 'goal', team: 'home', player: 'Julinho', number: 29, playerId: 'julinho-wiliete', detail: '1-0' },
+    { minute: 85, type: 'goal', team: 'home', player: 'Ning', number: 25, playerId: 'fifa-1jwu0l8', detail: '2-0' },
+  ],
 });
