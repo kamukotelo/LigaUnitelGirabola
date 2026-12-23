@@ -20,7 +20,9 @@ export default defineMatch({
     { minute: 54, type: 'sub', team: 'away', player: 'Vanilson', number: 17, playerId: 'vanilson', playerOut: 'Ilídio Panda' },
     // Mensagem: «23 Tiago Azulão sai» — o n.º 23 é Tiago Reis; Tiago Azulão é o 26 na ficha. Registado pelo nome, a confirmar.
     { minute: 54, type: 'sub', team: 'away', player: 'Depú', number: 29, playerId: 'depu', playerOut: 'Tiago Azulão' },
-    // Buba Jammeh era suplente: a substituição em que entrou ainda não foi comunicada.
+    { minute: 61, type: 'sub', team: 'home', player: 'Ning', number: 25, playerId: 'fifa-1jwu0l8', playerOut: 'Valter Monteiro' },
+    { minute: 61, type: 'sub', team: 'home', player: 'Buba Jammeh', number: 14, playerOut: 'Mabululu' },
+    { minute: 61, type: 'sub', team: 'home', player: 'Sidibé', number: 30, playerId: 'fifa-1qvfjm7', playerOut: 'Merdi' },
     { minute: 63, type: 'goal', team: 'home', player: 'Buba Jammeh', number: 14 },
   ],
   // Escalações, treinadores e equipa de arbitragem: «Lineup Geral 13.ª J Wiliete SC de Benguela» (DCE/ANCAF, recebido a 23/12/2026).
