@@ -1364,6 +1364,7 @@ insert into public.ancaf_match_events (match_id, minute, type, team_side, player
   ('m27-13-5', 41, 'yellow', 'home', 'Mule', 'fifa-1k39nk6', null, null, null, 1),
   ('m27-13-5', 54, 'sub', 'away', 'Vanilson', 'vanilson', null, 'Ilídio Panda', null, 2),
   ('m27-13-5', 54, 'sub', 'away', 'Depú', 'depu', null, 'Tiago Azulão', null, 3),
+  ('m27-13-5', 63, 'goal', 'home', 'Buba Jammeh', null, null, null, null, 4),
   ('m27-14-6', 34, 'goal', 'home', 'Vanilson', 'vanilson', null, null, '1-0', 0),
   ('m27-14-6', 41, 'yellow', 'away', 'Pequenino Castro (Cagodo)', 'pequenino-castro-huila', null, null, 'Rasteirar o adversário', 1),
   ('m27-14-6', 43, 'goal', 'home', 'Tiago Reis', 'tiago-reis', null, null, '2-0', 2),
