@@ -12,6 +12,11 @@ export default defineMatch({
   // Nova data: quarta 23/12, 15:30, Diretor de Competições DCE/ANCAF (Emanuel Valodia, 07/12/2026); estádio e transmissão sem alteração.
   // Hora 15:30 → 16:00: versão corrigida do comunicado da DCE de 07/12/2026 (recebida a 08/12/2026).
   schedule: { date: '2026-12-23T16:00:00+01:00', stadium: 'Estádio Nacional de Ombaka', scheduleStatus: 'official', broadcaster: 'Zsports', source: 'Comunicado da Direção de Competições da ANCAF de 07/12/2026 (oficialização da data, versão corrigida): quarta 23/12, 16:00; antes: data a anunciar (30/11/2026); Diretor de Competições DCE/ANCAF (Emanuel Valodia, grupo DCE, 18/11/2026); antes: Mapa oficial DCE/ANCAF — 11.ª a 15.ª jornadas (Eng. Valódia), recebido em 29/10/2026' },
+  // Em direto: informação do jogo enviada pela administração (23/12/2026); cartões a confirmar no Relatório do Árbitro.
+  result: { status: 'live', homeScore: 0, awayScore: 0, liveMinute: 33, updatedAt: '2026-12-23T16:40:00+01:00' },
+  events: [
+    { minute: 33, type: 'yellow', team: 'away', player: 'Kinito', number: 24, playerId: 'kinito' },
+  ],
   // Escalações, treinadores e equipa de arbitragem: «Lineup Geral 13.ª J Wiliete SC de Benguela» (DCE/ANCAF, recebido a 23/12/2026).
   // Observador de jogo: nomeação enviada pelo Diretor de Competições (Emanuel Valodia, 22/12/2026).
   officials: { referee: 'Chitano Domingos Francisco', assistants: ['Wilson Valdmiro Ntyamba', 'Estanislau Guedes Tavares Muluta Prata'], fourth: 'Gilberto Bernardino Kativa', commissioner: 'Vicente Domingos Napoleão Garcia' },
