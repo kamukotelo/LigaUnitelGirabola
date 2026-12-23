@@ -13,7 +13,7 @@ export default defineMatch({
   // Hora 15:30 → 16:00: versão corrigida do comunicado da DCE de 07/12/2026 (recebida a 08/12/2026).
   schedule: { date: '2026-12-23T16:00:00+01:00', stadium: 'Estádio Nacional de Ombaka', scheduleStatus: 'official', broadcaster: 'Zsports', source: 'Comunicado da Direção de Competições da ANCAF de 07/12/2026 (oficialização da data, versão corrigida): quarta 23/12, 16:00; antes: data a anunciar (30/11/2026); Diretor de Competições DCE/ANCAF (Emanuel Valodia, grupo DCE, 18/11/2026); antes: Mapa oficial DCE/ANCAF — 11.ª a 15.ª jornadas (Eng. Valódia), recebido em 29/10/2026' },
   // Em direto: mensagens do Futebol Total (23/12/2026); cartões a confirmar no Relatório do Árbitro.
-  result: { status: 'live', homeScore: 1, awayScore: 0, liveMinute: 78, updatedAt: '2026-12-23T17:41:00+01:00' },
+  result: { status: 'live', homeScore: 1, awayScore: 0, liveMinute: 80, updatedAt: '2026-12-23T17:43:00+01:00' },
   events: [
     { minute: 33, type: 'yellow', team: 'away', player: 'Kinito', number: 24, playerId: 'kinito' },
     { minute: 41, type: 'yellow', team: 'home', player: 'Mule', number: 8, playerId: 'fifa-1k39nk6' },
@@ -26,6 +26,7 @@ export default defineMatch({
     { minute: 63, type: 'goal', team: 'home', player: 'Buba Jammeh', number: 14 },
     { minute: 78, type: 'sub', team: 'home', player: 'Janderson', number: 6, playerId: 'janderson-wiliete', playerOut: 'Mindinho' },
     { minute: 78, type: 'sub', team: 'away', player: 'Mário Balbúrdia', number: 6, playerId: 'mario-balburdia', playerOut: 'Toro' },
+    { minute: 80, type: 'yellow', team: 'away', player: 'Mário Balbúrdia', number: 6, playerId: 'mario-balburdia' },
   ],
   // Escalações, treinadores e equipa de arbitragem: «Lineup Geral 13.ª J Wiliete SC de Benguela» (DCE/ANCAF, recebido a 23/12/2026).
   // Observador de jogo: nomeação enviada pelo Diretor de Competições (Emanuel Valodia, 22/12/2026).
