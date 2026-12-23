@@ -12,8 +12,8 @@ export default defineMatch({
   // Nova data: quarta 23/12, 15:30, Diretor de Competições DCE/ANCAF (Emanuel Valodia, 07/12/2026); estádio e transmissão sem alteração.
   // Hora 15:30 → 16:00: versão corrigida do comunicado da DCE de 07/12/2026 (recebida a 08/12/2026).
   schedule: { date: '2026-12-23T16:00:00+01:00', stadium: 'Estádio Nacional de Ombaka', scheduleStatus: 'official', broadcaster: 'Zsports', source: 'Comunicado da Direção de Competições da ANCAF de 07/12/2026 (oficialização da data, versão corrigida): quarta 23/12, 16:00; antes: data a anunciar (30/11/2026); Diretor de Competições DCE/ANCAF (Emanuel Valodia, grupo DCE, 18/11/2026); antes: Mapa oficial DCE/ANCAF — 11.ª a 15.ª jornadas (Eng. Valódia), recebido em 29/10/2026' },
-  // Em direto: mensagens do Futebol Total (23/12/2026); cartões a confirmar no Relatório do Árbitro.
-  result: { status: 'live', homeScore: 1, awayScore: 0, liveMinute: 87, updatedAt: '2026-12-23T17:50:00+01:00' },
+  // Resultado e eventos: mensagens do Futebol Total (23/12/2026), a confirmar no Relatório do Árbitro (FCMS).
+  result: { status: 'finished', homeScore: 1, awayScore: 0, halfTimeScore: '0-0', updatedAt: '2026-12-23T18:00:00+01:00' },
   events: [
     { minute: 33, type: 'yellow', team: 'away', player: 'Kinito', number: 24, playerId: 'kinito' },
     { minute: 41, type: 'yellow', team: 'home', player: 'Mule', number: 8, playerId: 'fifa-1k39nk6' },
