@@ -76,17 +76,6 @@ export default function NewsDetailPage() {
             )}
           </header>
 
-          {article.imageUrl && (
-            <figure className="mb-8">
-              <div className="relative aspect-[4/3] w-full overflow-hidden rounded-lg">
-                <Image src={article.imageUrl} alt={article.imageCaption ?? article.title} fill sizes="(max-width: 896px) 100vw, 896px" className="object-cover" priority />
-              </div>
-              {article.imageCaption && (
-                <figcaption className="mt-2 text-xs italic text-zinc-500 font-mono">{article.imageCaption}</figcaption>
-              )}
-            </figure>
-          )}
-
           <div className="prose prose-zinc dark:prose-invert max-w-none font-mono">
             <p className="text-xl leading-relaxed text-zinc-700 dark:text-zinc-300 font-medium mb-8">
               {article.summary}
@@ -94,9 +83,7 @@ export default function NewsDetailPage() {
             {article.content ? (
               <div className="space-y-6 text-zinc-600 dark:text-zinc-400 leading-loose">
                 {article.content.split('\n\n').map((paragraph, idx) => (
-                  paragraph.startsWith('## ')
-                    ? <h2 key={idx} className="text-xl font-display uppercase text-foreground pt-2">{paragraph.slice(3)}</h2>
-                    : <p key={idx}>{paragraph}</p>
+                  <p key={idx}>{paragraph}</p>
                 ))}
               </div>
             ) : (

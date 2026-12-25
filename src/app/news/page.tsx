@@ -5,7 +5,6 @@ import { ArrowRight } from 'lucide-react';
 import { getNewsArticles } from '@/lib/data';
 import AnimatedCard from '@/components/ui/AnimatedCard';
 import Link from 'next/link';
-import Image from 'next/image';
 import PageHeader from '@/components/ui/PageHeader';
 import EmptyState from '@/components/ui/EmptyState';
 
@@ -21,11 +20,6 @@ export default function NewsPage() {
         {news.length > 0 ? <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 2xl:grid-cols-4 gap-6 2xl:gap-7">
           {news.map((article, i) => (
             <AnimatedCard key={article.id} variant="holographic" delay={i * 0.1}>
-              {article.imageUrl && (
-                <div className="relative -mx-1 mb-4 aspect-[16/9] overflow-hidden rounded-md">
-                  <Image src={article.imageUrl} alt={article.imageCaption ?? article.title} fill sizes="(max-width: 768px) 100vw, 33vw" className="object-cover" />
-                </div>
-              )}
               <span className="text-[9px] font-mono uppercase bg-accent text-white px-2 py-0.5 rounded font-bold tracking-wider">
                 {article.category}
               </span>
