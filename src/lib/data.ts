@@ -332,6 +332,10 @@ export interface NewsArticle {
   reviewedAt?: string;
   publishedAt?: string;
   aiAssisted?: boolean;
+  /** Fotografia de destaque da notícia (em /public). */
+  imageUrl?: string;
+  /** Legenda da fotografia de destaque. */
+  imageCaption?: string;
   /** Páginas digitalizadas de um comunicado ou documento oficial. */
   documentImages?: string[];
   /** Ficheiro PDF original disponibilizado para consulta e descarga. */
@@ -2784,6 +2788,21 @@ export const TOP_ASSISTS: PlayerStats[] = PLAYERS
 
 // ── 6. NOTÍCIAS COMPLETA MOCKS ─────────────────────────────────────
 export const newsMock: NewsArticle[] = [
+  {
+    id: 'balanco-1a-volta-liga-unitel-girabola-2026-27',
+    title: 'Rigor e profissionalismo marcam balanço da 1.ª volta da Liga Unitel Girabola',
+    category: 'Competição',
+    date: '25 dez. 2026',
+    isoDate: '2026-12-25',
+    summary: 'A 1.ª volta da Liga Unitel Girabola 2026/2027, a primeira sob gestão centralizada da ANCAF, terminou a 23 de dezembro em Ombaka com um balanço organizativo positivo, com destaque para a Direção de Competições liderada por Valódia dos Santos.',
+    content: 'A primeira volta da Liga Unitel Girabola 2026/2027 chegou ao fim na tarde de 23 de dezembro, no Estádio Nacional de Ombaka, em Benguela, com o encontro de acerto de calendário entre o Wiliete de Benguela e o Petro de Luanda. Mais do que o desfecho desportivo dentro das quatro linhas, a conclusão desta primeira metade da prova - a primeira sob a gestão centralizada da Associação Nacional de Clubes Angolanos de Futebol (ANCAF) - deixa um balanço amplamente positivo no plano organizativo, com destaque para a liderança de Valódia dos Santos, Diretor de Competições da instituição.\n\n## Planeamento e cumprimento do calendário\n\nAssumir a direção técnica e operacional do principal escalão do futebol angolano numa época de transição exigiu pulso firme e visão estratégica. Ao longo das 15 jornadas disputadas, o departamento liderado por Valódia dos Santos demonstrou elevada capacidade na gestão do calendário competitivo. Mesmo perante os desafios logísticos e os compromissos internacionais dos clubes e das seleções nacionais, os acertos de jogos - culminando com o embate de dia 23 de dezembro - foram conduzidos com transparência e rigor, salvaguardando a verdade desportiva antes da pausa competitiva.\n\n## Exigência nas infraestruturas e segurança\n\nOutro ponto alto da gestão tem sido a aposta na dignificação do espetáculo e na proteção dos intervenientes. Desde a pré-época, o Director de Competições elevou os critérios nos recintos desportivos, exigindo condições adequadas nos relvados e nas estruturas de apoio. Nos dias de jogo, a articulação entre os delegados da liga, as forças de segurança e os clubes refletiu-se num ambiente mais organizado nos estádios, com cumprimento estrito dos horários, protocolos de acesso e medidas de assistência médica aos atletas.\n\n## Proximidade e modernização\n\nA presença assídua de Valódia dos Santos nos estádios - como se verificou novamente nas bancadas do Ombaka no fecho desta etapa - traduz uma gestão de proximidade, atenta ao detalhe e aberta ao diálogo permanente com os diretores de competição, comunicação e segurança dos 16 clubes participantes. Aliada à modernização dos canais de comunicação oficial e ao acompanhamento estatístico da prova, a atuação do Director de Competições da ANCAF consolida um novo paradigma de profissionalismo no futebol nacional.\n\nCom o encerramento bem-sucedido desta primeira volta, a expectativa para o arranque da segunda metade da competição, agendado para janeiro de 2027, é de continuidade na evolução organizativa, confirmando que a Liga Unitel Girabola está em boas mãos para alcançar patamares cada vez mais elevados de excelência.',
+    status: 'published',
+    author: 'Redação zerozero',
+    sourceName: 'zerozero.ao',
+    publishedAt: '2026-12-25T12:00:00+01:00',
+    imageUrl: '/news/balanco-1a-volta-2026-27.jpg',
+    imageCaption: 'Valódia dos Santos acompanhou de perto o encerramento da primeira volta da Liga Unitel Girabola em Benguela. (Foto: DR)',
+  },
   {
     id: 'comunicado-oficial-016-dce-ancaf-2026',
     title: 'Minuto de silêncio em homenagem a Jorge Macedo no Sagrada Esperança–Petro de Luanda',
