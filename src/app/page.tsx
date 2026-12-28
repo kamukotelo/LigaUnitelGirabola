@@ -171,6 +171,10 @@ export default function Home() {
   const { matches: seasonMatches } = useOfficialCalendar(CURRENT_SEASON_ID);
   const matchesPlayed = seasonMatches.filter((m) => m.status === 'finished').length;
   const roundsCount = new Set(seasonMatches.map((m) => m.round)).size;
+  const matchesTotal = seasonMatches.length;
+  // Jornadas realizadas: todas as partidas da jornada encerradas.
+  const roundsPlayed = [...new Set(seasonMatches.map((m) => m.round))]
+    .filter((round) => seasonMatches.filter((m) => m.round === round).every((m) => m.status === 'finished')).length;
   const topScorer = CURRENT_SEASON_SCORERS.reduce<(typeof CURRENT_SEASON_SCORERS)[number] | null>(
     (best, player) => (best && best.goals >= player.goals ? best : player),
     null,
@@ -204,9 +208,9 @@ export default function Home() {
   ].filter(Boolean);
 
   const stats = [
-    { label: 'Clubes', value: teamsCount, icon: Shield, href: ROUTES.teams },
-    { label: 'Jogos Disputados', value: matchesPlayed, icon: Trophy, href: ROUTES.calendar },
-    { label: 'Jornadas', value: roundsCount, icon: Calendar, href: ROUTES.calendar },
+    { label: 'Clubes', value: teamsCount, total: undefined as number | undefined, icon: Shield, href: ROUTES.teams },
+    { label: 'Jogos realizados', value: matchesPlayed, total: matchesTotal, icon: Trophy, href: ROUTES.calendar },
+    { label: 'Jornadas', value: roundsPlayed, total: roundsCount, icon: Calendar, href: ROUTES.calendar },
     { label: 'Golos Marcados', value: seasonGoals, icon: Flame, href: ROUTES.stats },
   ];
 
@@ -309,8 +313,9 @@ export default function Home() {
                 delay={i * 0.1}
               >
                 <stat.icon className="text-accent mx-auto mb-3 group-hover:scale-110 transition-transform duration-200" size={24} />
-                <h2 className="text-4xl font-display text-primary">
+                <h2 className="text-4xl font-display text-primary whitespace-nowrap">
                   <AnimatedCounter value={stat.value} />
+                  {stat.total !== undefined && <span className="text-xl md:text-4xl text-zinc-400"> / {stat.total}</span>}
                 </h2>
                 <p className="text-[10px] font-mono uppercase tracking-widest text-zinc-500 mt-2 group-hover:text-primary transition-colors">
                   {stat.label}
