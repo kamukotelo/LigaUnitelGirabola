@@ -6,6 +6,6 @@ export default defineMatch({
   round: 16,
   homeTeamId: 'kabuscorp',
   awayTeamId: 'primeiromaio',
-  schedule: { date: '2027-01-16T14:00:00+00:00', stadium: 'Estádio 22 de Junho', scheduleStatus: 'provisional' },
+  schedule: { date: '2027-01-17T15:30:00+01:00', stadium: 'Estádio 22 de Junho', scheduleStatus: 'official', broadcaster: 'Zsports', source: 'Mapa da 16.ª jornada — imagens recebidas em 28/12/2026' },
   // O Kabuscorp recebe no Estádio 22 de Junho (indicação de 28/09/2026).
 });

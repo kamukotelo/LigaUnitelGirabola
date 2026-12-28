@@ -6,5 +6,5 @@ export default defineMatch({
   round: 17,
   homeTeamId: 'desphuila',
   awayTeamId: 'cabinda',
-  schedule: { date: '2027-01-23T14:00:00+00:00', stadium: 'Estádio da Tundavala', scheduleStatus: 'provisional' },
+  schedule: { date: '2027-01-20T15:30:00+01:00', stadium: 'Estádio da Tundavala', scheduleStatus: 'official', source: 'Mapa da 17.ª jornada — imagens recebidas em 28/12/2026' },
 });

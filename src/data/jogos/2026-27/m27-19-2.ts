@@ -6,5 +6,5 @@ export default defineMatch({
   round: 19,
   homeTeamId: 'sagrada',
   awayTeamId: 'lundasul',
-  schedule: { date: '2027-02-06T14:00:00+00:00', stadium: 'Estádio do Sagrada Esperança', scheduleStatus: 'provisional' },
+  schedule: { date: '2027-02-06T15:00:00+01:00', stadium: 'Estádio do Sagrada Esperança', scheduleStatus: 'official', source: 'Mapa da 19.ª jornada — imagens recebidas em 28/12/2026' },
 });

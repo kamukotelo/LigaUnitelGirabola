@@ -6,5 +6,5 @@ export default defineMatch({
   round: 16,
   homeTeamId: 'sagrada',
   awayTeamId: 'bravos',
-  schedule: { date: '2027-01-16T14:00:00+00:00', stadium: 'Estádio do Sagrada Esperança', scheduleStatus: 'provisional' },
+  schedule: { date: '2027-01-16T15:00:00+01:00', stadium: 'Estádio do Sagrada Esperança', scheduleStatus: 'official', broadcaster: 'Zsports', source: 'Mapa da 16.ª jornada — imagens recebidas em 28/12/2026' },
 });

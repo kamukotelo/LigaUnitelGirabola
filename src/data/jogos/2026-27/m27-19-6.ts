@@ -6,5 +6,5 @@ export default defineMatch({
   round: 19,
   homeTeamId: 'petro',
   awayTeamId: 'saosalvador',
-  schedule: { date: '2027-02-06T14:00:00+00:00', stadium: 'Estádio 11 de Novembro', scheduleStatus: 'provisional' },
+  schedule: { date: '2027-02-07T17:30:00+01:00', stadium: 'Estádio 11 de Novembro', scheduleStatus: 'official', broadcaster: 'Zsports', source: 'Mapa da 19.ª jornada — imagens recebidas em 28/12/2026' },
 });
