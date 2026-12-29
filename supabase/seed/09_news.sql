@@ -4,6 +4,21 @@
 -- ═════════════════════════════════════════════════════════════════════
 
 insert into public.ancaf_news (id, title, category, date, iso_date, summary, content, status, author, source_name, source_url, published_at, document_images, document_url, ai_assisted) values
+  ('balanco-1a-volta-liga-unitel-girabola-2026-27', 'Rigor e profissionalismo marcam balanço da 1.ª volta da Liga Unitel Girabola', 'Competição', '2026-12-25T00:00:00.000Z', '2026-12-25', 'A 1.ª volta da Liga Unitel Girabola 2026/2027, a primeira sob gestão centralizada da ANCAF, terminou a 23 de dezembro em Ombaka com um balanço organizativo positivo, com destaque para a Direção de Competições liderada por Valódia dos Santos.', 'A primeira volta da Liga Unitel Girabola 2026/2027 chegou ao fim na tarde de 23 de dezembro, no Estádio Nacional de Ombaka, em Benguela, com o encontro de acerto de calendário entre o Wiliete de Benguela e o Petro de Luanda. Mais do que o desfecho desportivo dentro das quatro linhas, a conclusão desta primeira metade da prova - a primeira sob a gestão centralizada da Associação Nacional de Clubes Angolanos de Futebol (ANCAF) - deixa um balanço amplamente positivo no plano organizativo, com destaque para a liderança de Valódia dos Santos, Diretor de Competições da instituição.
+
+## Planeamento e cumprimento do calendário
+
+Assumir a direção técnica e operacional do principal escalão do futebol angolano numa época de transição exigiu pulso firme e visão estratégica. Ao longo das 15 jornadas disputadas, o departamento liderado por Valódia dos Santos demonstrou elevada capacidade na gestão do calendário competitivo. Mesmo perante os desafios logísticos e os compromissos internacionais dos clubes e das seleções nacionais, os acertos de jogos - culminando com o embate de dia 23 de dezembro - foram conduzidos com transparência e rigor, salvaguardando a verdade desportiva antes da pausa competitiva.
+
+## Exigência nas infraestruturas e segurança
+
+Outro ponto alto da gestão tem sido a aposta na dignificação do espetáculo e na proteção dos intervenientes. Desde a pré-época, o Director de Competições elevou os critérios nos recintos desportivos, exigindo condições adequadas nos relvados e nas estruturas de apoio. Nos dias de jogo, a articulação entre os delegados da liga, as forças de segurança e os clubes refletiu-se num ambiente mais organizado nos estádios, com cumprimento estrito dos horários, protocolos de acesso e medidas de assistência médica aos atletas.
+
+## Proximidade e modernização
+
+A presença assídua de Valódia dos Santos nos estádios - como se verificou novamente nas bancadas do Ombaka no fecho desta etapa - traduz uma gestão de proximidade, atenta ao detalhe e aberta ao diálogo permanente com os diretores de competição, comunicação e segurança dos 16 clubes participantes. Aliada à modernização dos canais de comunicação oficial e ao acompanhamento estatístico da prova, a atuação do Director de Competições da ANCAF consolida um novo paradigma de profissionalismo no futebol nacional.
+
+Com o encerramento bem-sucedido desta primeira volta, a expectativa para o arranque da segunda metade da competição, agendado para janeiro de 2027, é de continuidade na evolução organizativa, confirmando que a Liga Unitel Girabola está em boas mãos para alcançar patamares cada vez mais elevados de excelência.', 'published', 'Redação zerozero', 'zerozero.ao', null, '2026-12-25T12:00:00+01:00', '[]'::jsonb, null, false),
   ('comunicado-oficial-016-dce-ancaf-2026', 'Minuto de silêncio em homenagem a Jorge Macedo no Sagrada Esperança–Petro de Luanda', 'Comunicado Oficial', '2026-12-08T00:00:00.000Z', '2026-12-08', 'Pelo Comunicado Oficial N.º 016-DCE/ANCAF/2026, a ANCAF autoriza um minuto de silêncio em homenagem a Jorge Macedo, pelos seus contributos como Chefe de Departamento de Futebol, no jogo entre o GD Sagrada Esperança e o Atlético Petróleos de Luanda, da 5.ª jornada da Liga Unitel Girabola 2026-2027.', 'Comunicado Oficial N.º 016-DCE/ANCAF/2026
 Assunto: Minuto de Silêncio
 Para: os 16 clubes participantes da Liga Unitel Girabola
